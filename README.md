@@ -41,7 +41,7 @@ dashboard/
 2. **Run the extraction script**
 
    ```bash
-   npm run extract
+   pnpm run extract
    ```
 
    This generates three files in `static/data/`:
@@ -51,25 +51,25 @@ dashboard/
 
 3. **Build the dashboard**
    ```bash
-   npm run build
+   pnpm run build
    ```
    Outputs to `../static/dashboard/` with precompressed `.gz` and `.br` files
 
 ### Development
 
 ```bash
-# Install dependencies
-npm install
+# With Node 22 and Corepack enabled, install the locked dependencies
+pnpm install --frozen-lockfile
 
 # Start dev server
-npm run dev
+pnpm run dev
 
 # Type check
-npm run check
+pnpm run check
 
 # Lint and format
-npm run lint
-npm run format
+pnpm run lint
+pnpm run format
 ```
 
 ## Performance Optimizations
