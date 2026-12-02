@@ -1,5 +1,9 @@
 node_modules
 
+# Local workout exports and SQLite sidecars
+/data/*.db
+/data/*.db-*
+
 # Output
 .output
 .vercel
