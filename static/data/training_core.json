@@ -2788,10 +2788,12 @@
     ]
   },
   "polarSummary": {
-    "totalCalories": 0,
-    "totalSessions": 0,
-    "avgCaloriesPerSession": 0,
-    "totalHrMinutes": 0,
-    "overallAvgHr": 0
+    "totalCalories": 235890,
+    "totalSessions": 488,
+    "calorieSessions": 485,
+    "hrSessions": 485,
+    "avgCaloriesPerSession": 486.4,
+    "totalHrMinutes": 57514,
+    "overallAvgHr": 116
   }
 }
