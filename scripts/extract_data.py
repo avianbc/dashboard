@@ -1463,7 +1463,7 @@ def parse_pt_seconds(duration_str):
     return total_seconds / 60.0
 
 
-def get_polar_sessions():
+def get_polar_sessions(polar_dir):
     """
     Extract per-session aggregate data from Polar training-session JSON files.
 
@@ -1475,7 +1475,6 @@ def get_polar_sessions():
     """
     import glob as glob_module
 
-    polar_dir = os.path.join(SCRIPT_DIR, '..', 'data', 'polar-user-data')
     pattern = os.path.join(polar_dir, 'training-session-*.json')
     files = sorted(glob_module.glob(pattern))
 
@@ -1483,11 +1482,8 @@ def get_polar_sessions():
     by_date = {}  # date -> list of session dicts
 
     for filepath in files:
-        try:
-            with open(filepath, encoding='utf-8') as f:
-                d = json.load(f)
-        except Exception:
-            continue
+        with open(filepath, encoding='utf-8') as f:
+            d = json.load(f)
 
         start_time = d.get('startTime', '')
         if not start_time:
@@ -1520,6 +1516,7 @@ def get_polar_sessions():
             'minHr': min_hr,
             'durationMinutes': duration_minutes,
             'kiloCalories': kcal,
+            'hasCalories': d.get('kiloCalories') is not None,
             'sport': sport,
             'cardioLoad': cardio_load,
             'cardioLoadInterpretation': cardio_load_interp,
@@ -1575,11 +1572,12 @@ def get_polar_sessions():
     all_sessions_flat = [s for sessions in by_date.values() for s in sessions]
     total_kcal = sum(s['kiloCalories'] for s in all_sessions_flat)
     total_sessions = len(all_sessions_flat)
-    avg_kcal = round(total_kcal / total_sessions, 1) if total_sessions > 0 else 0
+    calorie_sessions = sum(s['hasCalories'] for s in all_sessions_flat)
+    avg_kcal = round(total_kcal / calorie_sessions, 1) if calorie_sessions else 0
     total_hr_minutes = sum(s['durationMinutes'] for s in all_sessions_flat if s['avgHr'] > 0)
 
     # Weighted-average HR across all sessions (by duration)
-    hr_sessions = [s for s in all_sessions_flat if s['avgHr'] > 0]
+    hr_sessions = [s for s in all_sessions_flat if s['avgHr'] > 0 and s['durationMinutes'] > 0]
     overall_avg_hr = 0
     if hr_sessions:
         total_hr_x_dur = sum(s['avgHr'] * s['durationMinutes'] for s in hr_sessions)
@@ -1589,6 +1587,8 @@ def get_polar_sessions():
     polar_summary = {
         'totalCalories': round(total_kcal),
         'totalSessions': total_sessions,
+        'calorieSessions': calorie_sessions,
+        'hrSessions': len(hr_sessions),
         'avgCaloriesPerSession': avg_kcal,
         'totalHrMinutes': round(total_hr_minutes),
         'overallAvgHr': overall_avg_hr,
@@ -1681,6 +1681,7 @@ def main():
     parser.add_argument('-d', '--db', dest='db_path', default=DB_PATH, help='Path to SQLite database file')
     parser.add_argument('-o', '--out', dest='output_path', default=OUTPUT_PATH, help='Output JSON path')
     parser.add_argument('-v', '--verbose', action='store_true', help='Verbose output')
+    parser.add_argument('--polar-dir', help='Replace Polar history with a complete extracted Polar session export')
     args = parser.parse_args()
 
     if args.verbose:
@@ -1718,7 +1719,18 @@ def main():
     milestones = get_milestones(conn, summary)
 
     print("Extracting Polar heart rate data...")
-    polar_calendar, polar_summary, polar_monthly, polar_notable = get_polar_sessions()
+    if args.polar_dir:
+        polar_calendar, polar_summary, polar_monthly, polar_notable = get_polar_sessions(args.polar_dir)
+        if not polar_summary['totalSessions']:
+            parser.error('--polar-dir contains no usable training sessions; no output written')
+    else:
+        # A lifting-only export must not replace the independently recorded Polar history.
+        with open(args.output_path if os.path.isfile(args.output_path) else OUTPUT_PATH, encoding='utf-8') as f:
+            previous = json.load(f)
+        polar_calendar = {day: entry['polar'] for day, entry in previous['workoutCalendar'].items() if 'polar' in entry}
+        polar_summary = previous['polarSummary']
+        polar_monthly = previous['polarMonthly']
+        polar_notable = [event for event in previous['notableWorkouts'] if event.get('category') == 'cardio']
 
     # Merge Polar data into workout_calendar (overlay polar key, add cardio-only days)
     for date_str, polar_day in polar_calendar.items():

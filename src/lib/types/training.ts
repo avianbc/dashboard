@@ -78,6 +78,8 @@ export interface PolarDayData {
 export interface PolarSummary {
 	totalCalories: number;
 	totalSessions: number;
+	calorieSessions: number;
+	hrSessions: number;
 	avgCaloriesPerSession: number;
 	totalHrMinutes: number;
 	overallAvgHr: number;

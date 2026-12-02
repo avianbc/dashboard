@@ -313,7 +313,7 @@
 				</Card>
 
 				<!-- Calories Burned -->
-				{#if polarSummary}
+				{#if polarSummary?.calorieSessions}
 					<Card
 						hover
 						class="stat-card"
@@ -324,19 +324,18 @@
 							<Flame size={24} />
 						</div>
 						<div class="stat-content">
-							<div class="stat-label">Calories Burned</div>
+							<div class="stat-label">Recorded calories</div>
 							<div class="stat-value">
-								<AnimatedNumber
-									value={polarSummary.totalCalories}
-									format={(v) => formatCompactNumber(v)}
-								/>
+								{formatNumber(polarSummary.totalCalories)}
 								<span class="unit-label">kcal</span>
 							</div>
 							<div class="stat-subtitle fun-comparison">
-								≈ {Math.round(polarSummary.totalCalories / 285)} slices of pizza
+								across {formatNumber(polarSummary.calorieSessions)} Polar sessions
 							</div>
 						</div>
 					</Card>
+				{:else}
+					<Card class="stat-card" role="listitem"><div class="stat-label">Recorded calories</div><p>No Polar data</p></Card>
 				{/if}
 
 				<!-- Row 2: Supporting texture -->
@@ -418,7 +417,7 @@
 				</Card>
 
 				<!-- Avg Workout HR -->
-				{#if polarSummary}
+				{#if polarSummary?.hrSessions}
 					<Card
 						hover
 						class="stat-card"
@@ -429,19 +428,18 @@
 							<Activity size={24} />
 						</div>
 						<div class="stat-content">
-							<div class="stat-label">Avg Workout HR</div>
+							<div class="stat-label">Avg recorded HR</div>
 							<div class="stat-value">
-								<AnimatedNumber
-									value={polarSummary.overallAvgHr}
-									format={(v) => formatNumber(Math.round(v))}
-								/>
+								{formatNumber(polarSummary.overallAvgHr)}
 								<span class="unit-label">bpm</span>
 							</div>
 							<div class="stat-subtitle fun-comparison">
-								across {formatNumber(polarSummary.totalSessions)} sessions
+								across {formatNumber(polarSummary.hrSessions)} Polar sessions
 							</div>
 						</div>
 					</Card>
+				{:else}
+					<Card class="stat-card" role="listitem"><div class="stat-label">Avg recorded HR</div><p>No Polar data</p></Card>
 				{/if}
 			</div>
 		</section>

@@ -55,6 +55,8 @@ dashboard/
    ```
    Outputs to `../static/dashboard/` with precompressed `.gz` and `.br` files
 
+A strength-only extraction preserves the Polar aggregates from `training_data.json`. To replace the Polar history, use a **complete** Polar export. Unzip its `training-session-*.json` files into a private folder outside the repository, then run `python scripts/extract_data.py --polar-dir /path/to/session-folder` from `dashboard/`. Don't combine overlapping exports. Only commit the generated JSON, never the raw export. Each summary card counts sessions with a measurement for that metric.
+
 ### Development
 
 ```bash
