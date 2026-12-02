@@ -1,12 +1,12 @@
 {
   "summary": {
-    "totalWorkouts": 1002,
-    "totalSets": 10015,
-    "totalVolumeLbs": 7104906.5,
-    "totalVolumeKg": 3216852.5,
-    "totalHours": 765.9,
-    "totalReps": 61334,
-    "totalTons": 3552.5,
+    "totalWorkouts": 1092,
+    "totalSets": 10965,
+    "totalVolumeLbs": 7738584.0,
+    "totalVolumeKg": 3503707.5,
+    "totalHours": 841.2,
+    "totalReps": 66660,
+    "totalTons": 3869.3,
     "bestMonthEver": {
       "month": "2021-04",
       "volumeLbs": 213930.0,
@@ -19,10 +19,10 @@
       "workouts": 220
     },
     "firstWorkout": "2019-01-23",
-    "lastWorkout": "2026-03-20",
-    "avgWorkoutDuration": 45.9,
-    "avgVolumePerWorkoutLbs": 7090.73,
-    "avgVolumePerWorkoutKg": 3210.43,
+    "lastWorkout": "2026-12-02",
+    "avgWorkoutDuration": 46.2,
+    "avgVolumePerWorkoutLbs": 7086.62,
+    "avgVolumePerWorkoutKg": 3208.52,
     "avgSetsPerWorkout": 10.0,
     "workoutsPerWeekAvg": 2.7
   },
@@ -321,62 +321,62 @@
     }
   },
   "daysSinceLastPR": {
-    "squat": 901,
-    "bench": 1199,
-    "deadlift": 1564,
-    "ohp": 1138
+    "squat": 1156,
+    "bench": 1454,
+    "deadlift": 1819,
+    "ohp": 1393
   },
   "barTravel": {
     "byLift": {
       "squat": {
-        "totalReps": 10866,
+        "totalReps": 12276,
         "distancePerRepInches": 47,
-        "totalInches": 510702,
-        "totalFeet": 42558.5,
-        "totalMiles": 8.06,
-        "totalMeters": 12971.83,
-        "totalKm": 12.97
+        "totalInches": 576972,
+        "totalFeet": 48081.0,
+        "totalMiles": 9.11,
+        "totalMeters": 14655.09,
+        "totalKm": 14.66
       },
       "bench": {
-        "totalReps": 16131,
+        "totalReps": 17079,
         "distancePerRepInches": 38,
-        "totalInches": 612978,
-        "totalFeet": 51081.5,
-        "totalMiles": 9.67,
-        "totalMeters": 15569.64,
-        "totalKm": 15.57
+        "totalInches": 649002,
+        "totalFeet": 54083.5,
+        "totalMiles": 10.24,
+        "totalMeters": 16484.65,
+        "totalKm": 16.48
       },
       "deadlift": {
-        "totalReps": 7053,
+        "totalReps": 7684,
         "distancePerRepInches": 50.3,
-        "totalInches": 354765.9,
-        "totalFeet": 29563.82,
-        "totalMiles": 5.6,
-        "totalMeters": 9011.05,
-        "totalKm": 9.01
+        "totalInches": 386505.2,
+        "totalFeet": 32208.77,
+        "totalMiles": 6.1,
+        "totalMeters": 9817.23,
+        "totalKm": 9.82
       },
       "ohp": {
-        "totalReps": 9474,
+        "totalReps": 10386,
         "distancePerRepInches": 48,
-        "totalInches": 454752,
-        "totalFeet": 37896.0,
-        "totalMiles": 7.18,
-        "totalMeters": 11550.7,
-        "totalKm": 11.55
+        "totalInches": 498528,
+        "totalFeet": 41544.0,
+        "totalMiles": 7.87,
+        "totalMeters": 12662.61,
+        "totalKm": 12.66
       }
     },
     "total": {
-      "inches": 1933197.9,
-      "feet": 161099.82,
-      "miles": 30.51,
-      "meters": 49103.23,
-      "km": 49.1
+      "inches": 2111007.2,
+      "feet": 175917.27,
+      "miles": 33.32,
+      "meters": 53619.58,
+      "km": 53.62
     },
     "landmarks": {
-      "everestClimbs": 5.55,
-      "empireStateClimbs": 110.8,
-      "eiffelTowerClimbs": 148.8,
-      "statueOfLibertyClimbs": 528.2
+      "everestClimbs": 6.06,
+      "empireStateClimbs": 121.0,
+      "eiffelTowerClimbs": 162.4,
+      "statueOfLibertyClimbs": 576.8
     },
     "distancePerRepInches": {
       "squat": 47,
@@ -387,7 +387,7 @@
   },
   "powerliftingTotals": {
     "current": {
-      "date": "2026-03-20",
+      "date": "2026-12-02",
       "totalLbs": 1276.17,
       "totalKg": 580.33,
       "squatE1rm": 442.0,
@@ -2042,6 +2042,210 @@
         "volumeLbs": 29635.0,
         "volumeKg": 13435.0,
         "workouts": 3
+      },
+      {
+        "week": "2026-W12",
+        "volumeLbs": 26672.5,
+        "volumeKg": 12110.0,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W13",
+        "volumeLbs": 29352.5,
+        "volumeKg": 13327.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W14",
+        "volumeLbs": 16530.0,
+        "volumeKg": 7490.0,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W16",
+        "volumeLbs": 16680.0,
+        "volumeKg": 7550.0,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W17",
+        "volumeLbs": 19720.0,
+        "volumeKg": 8942.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W18",
+        "volumeLbs": 24112.5,
+        "volumeKg": 10932.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W19",
+        "volumeLbs": 24720.0,
+        "volumeKg": 11200.0,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W20",
+        "volumeLbs": 28240.0,
+        "volumeKg": 12780.0,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W21",
+        "volumeLbs": 23812.5,
+        "volumeKg": 10707.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W22",
+        "volumeLbs": 14560.0,
+        "volumeKg": 6602.5,
+        "workouts": 2
+      },
+      {
+        "week": "2026-W23",
+        "volumeLbs": 23912.5,
+        "volumeKg": 10837.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W24",
+        "volumeLbs": 24000.0,
+        "volumeKg": 10865.0,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W25",
+        "volumeLbs": 24592.5,
+        "volumeKg": 11100.0,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W26",
+        "volumeLbs": 20885.0,
+        "volumeKg": 9440.0,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W27",
+        "volumeLbs": 16510.0,
+        "volumeKg": 7487.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W29",
+        "volumeLbs": 5910.0,
+        "volumeKg": 2690.0,
+        "workouts": 2
+      },
+      {
+        "week": "2026-W30",
+        "volumeLbs": 20605.0,
+        "volumeKg": 9372.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W31",
+        "volumeLbs": 21530.0,
+        "volumeKg": 9672.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W32",
+        "volumeLbs": 22040.0,
+        "volumeKg": 9952.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W33",
+        "volumeLbs": 25605.0,
+        "volumeKg": 11580.0,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W34",
+        "volumeLbs": 15610.0,
+        "volumeKg": 7060.0,
+        "workouts": 2
+      },
+      {
+        "week": "2026-W35",
+        "volumeLbs": 23497.5,
+        "volumeKg": 10635.0,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W36",
+        "volumeLbs": 22617.5,
+        "volumeKg": 10267.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W37",
+        "volumeLbs": 20062.5,
+        "volumeKg": 9057.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W38",
+        "volumeLbs": 4685.0,
+        "volumeKg": 2130.0,
+        "workouts": 1
+      },
+      {
+        "week": "2026-W39",
+        "volumeLbs": 4560.0,
+        "volumeKg": 2072.5,
+        "workouts": 1
+      },
+      {
+        "week": "2026-W40",
+        "volumeLbs": 12670.0,
+        "volumeKg": 5745.0,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W41",
+        "volumeLbs": 18760.0,
+        "volumeKg": 8487.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W43",
+        "volumeLbs": 15940.0,
+        "volumeKg": 7175.0,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W44",
+        "volumeLbs": 12690.0,
+        "volumeKg": 5747.5,
+        "workouts": 2
+      },
+      {
+        "week": "2026-W45",
+        "volumeLbs": 19415.0,
+        "volumeKg": 8832.5,
+        "workouts": 3
+      },
+      {
+        "week": "2026-W46",
+        "volumeLbs": 7070.0,
+        "volumeKg": 3165.0,
+        "workouts": 1
+      },
+      {
+        "week": "2026-W47",
+        "volumeLbs": 12885.0,
+        "volumeKg": 5847.5,
+        "workouts": 2
+      },
+      {
+        "week": "2026-W48",
+        "volumeLbs": 13225.0,
+        "volumeKg": 5992.5,
+        "workouts": 2
       }
     ],
     "monthly": [
@@ -2473,9 +2677,63 @@
       },
       {
         "month": "2026-03",
-        "volumeLbs": 86240.0,
-        "volumeKg": 39005.0,
+        "volumeLbs": 124955.0,
+        "volumeKg": 56592.5,
+        "workouts": 13
+      },
+      {
+        "month": "2026-04",
+        "volumeLbs": 63700.0,
+        "volumeKg": 28875.0,
+        "workouts": 10
+      },
+      {
+        "month": "2026-05",
+        "volumeLbs": 107425.0,
+        "volumeKg": 48577.5,
+        "workouts": 13
+      },
+      {
+        "month": "2026-06",
+        "volumeLbs": 93850.0,
+        "volumeKg": 42487.5,
+        "workouts": 12
+      },
+      {
+        "month": "2026-07",
+        "volumeLbs": 57125.0,
+        "volumeKg": 25907.5,
+        "workouts": 10
+      },
+      {
+        "month": "2026-08",
+        "volumeLbs": 93322.5,
+        "volumeKg": 42135.0,
+        "workouts": 12
+      },
+      {
+        "month": "2026-09",
+        "volumeLbs": 66885.0,
+        "volumeKg": 30292.5,
+        "workouts": 10
+      },
+      {
+        "month": "2026-10",
+        "volumeLbs": 47370.0,
+        "volumeKg": 21407.5,
         "workouts": 9
+      },
+      {
+        "month": "2026-11",
+        "volumeLbs": 58870.0,
+        "volumeKg": 26677.5,
+        "workouts": 9
+      },
+      {
+        "month": "2026-12",
+        "volumeLbs": 6415.0,
+        "volumeKg": 2907.5,
+        "workouts": 1
       }
     ],
     "yearly": [
@@ -2523,9 +2781,9 @@
       },
       {
         "year": 2026,
-        "volumeLbs": 237017.5,
-        "volumeKg": 107322.5,
-        "workouts": 28
+        "volumeLbs": 870695.0,
+        "volumeKg": 394177.5,
+        "workouts": 118
       }
     ]
   },
