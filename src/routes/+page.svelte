@@ -178,7 +178,12 @@
 			<div class="header-content">
 				<div>
 					<h1 id="page-title">Proof Of Work</h1>
-					<p class="text-secondary">A data-driven look at my training journey</p>
+					{#if coreData.summary?.lastWorkout}
+						<p class="text-secondary">
+							Strength training data through
+							<time datetime={coreData.summary.lastWorkout}>{coreData.summary.lastWorkout}</time>
+						</p>
+					{/if}
 				</div>
 				<nav class="header-controls" aria-label="Settings and preferences">
 					<Button

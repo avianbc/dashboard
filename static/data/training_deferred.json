@@ -5993,6 +5993,540 @@
       "volumeLbs": 9520.0,
       "volumeKg": 4300.0,
       "workouts": 1
+    },
+    {
+      "date": "2026-03-23",
+      "volumeLbs": 8882.5,
+      "volumeKg": 4002.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-03-25",
+      "volumeLbs": 7955.0,
+      "volumeKg": 3615.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-03-27",
+      "volumeLbs": 9835.0,
+      "volumeKg": 4492.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-03-30",
+      "volumeLbs": 12042.5,
+      "volumeKg": 5477.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-04-01",
+      "volumeLbs": 7045.0,
+      "volumeKg": 3205.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-04-03",
+      "volumeLbs": 10265.0,
+      "volumeKg": 4645.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-04-06",
+      "volumeLbs": 6052.5,
+      "volumeKg": 2737.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-04-08",
+      "volumeLbs": 9452.5,
+      "volumeKg": 4285.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-04-10",
+      "volumeLbs": 1025.0,
+      "volumeKg": 467.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-04-20",
+      "volumeLbs": 6480.0,
+      "volumeKg": 2920.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-04-22",
+      "volumeLbs": 6340.0,
+      "volumeKg": 2870.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-04-24",
+      "volumeLbs": 3860.0,
+      "volumeKg": 1760.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-04-27",
+      "volumeLbs": 7225.0,
+      "volumeKg": 3297.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-04-29",
+      "volumeLbs": 5955.0,
+      "volumeKg": 2687.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-01",
+      "volumeLbs": 6540.0,
+      "volumeKg": 2957.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-04",
+      "volumeLbs": 8730.0,
+      "volumeKg": 3950.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-06",
+      "volumeLbs": 7007.5,
+      "volumeKg": 3202.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-08",
+      "volumeLbs": 8375.0,
+      "volumeKg": 3780.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-11",
+      "volumeLbs": 8245.0,
+      "volumeKg": 3702.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-13",
+      "volumeLbs": 8465.0,
+      "volumeKg": 3847.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-15",
+      "volumeLbs": 8010.0,
+      "volumeKg": 3650.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-18",
+      "volumeLbs": 9830.0,
+      "volumeKg": 4462.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-20",
+      "volumeLbs": 8330.0,
+      "volumeKg": 3755.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-22",
+      "volumeLbs": 10080.0,
+      "volumeKg": 4562.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-25",
+      "volumeLbs": 5415.0,
+      "volumeKg": 2445.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-27",
+      "volumeLbs": 10280.0,
+      "volumeKg": 4625.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-05-29",
+      "volumeLbs": 8117.5,
+      "volumeKg": 3637.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-06-01",
+      "volumeLbs": 9660.0,
+      "volumeKg": 4372.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-06-03",
+      "volumeLbs": 4900.0,
+      "volumeKg": 2230.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-06-08",
+      "volumeLbs": 9210.0,
+      "volumeKg": 4152.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-06-10",
+      "volumeLbs": 6217.5,
+      "volumeKg": 2810.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-06-12",
+      "volumeLbs": 8485.0,
+      "volumeKg": 3875.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-06-15",
+      "volumeLbs": 6365.0,
+      "volumeKg": 2897.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-06-17",
+      "volumeLbs": 7730.0,
+      "volumeKg": 3472.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-06-19",
+      "volumeLbs": 9905.0,
+      "volumeKg": 4495.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-06-22",
+      "volumeLbs": 8892.5,
+      "volumeKg": 4012.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-06-24",
+      "volumeLbs": 8980.0,
+      "volumeKg": 4032.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-06-26",
+      "volumeLbs": 6720.0,
+      "volumeKg": 3055.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-06-29",
+      "volumeLbs": 6785.0,
+      "volumeKg": 3082.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-07-01",
+      "volumeLbs": 6630.0,
+      "volumeKg": 2995.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-07-03",
+      "volumeLbs": 7470.0,
+      "volumeKg": 3362.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-07-06",
+      "volumeLbs": 7905.0,
+      "volumeKg": 3595.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-07-08",
+      "volumeLbs": 6060.0,
+      "volumeKg": 2727.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-07-10",
+      "volumeLbs": 2545.0,
+      "volumeKg": 1165.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-07-22",
+      "volumeLbs": 3060.0,
+      "volumeKg": 1385.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-07-24",
+      "volumeLbs": 2850.0,
+      "volumeKg": 1305.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-07-27",
+      "volumeLbs": 5415.0,
+      "volumeKg": 2467.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-07-29",
+      "volumeLbs": 8330.0,
+      "volumeKg": 3762.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-07-31",
+      "volumeLbs": 6860.0,
+      "volumeKg": 3142.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-08-03",
+      "volumeLbs": 7825.0,
+      "volumeKg": 3515.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-08-05",
+      "volumeLbs": 7015.0,
+      "volumeKg": 3170.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-08-07",
+      "volumeLbs": 6690.0,
+      "volumeKg": 2987.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-08-10",
+      "volumeLbs": 7540.0,
+      "volumeKg": 3397.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-08-12",
+      "volumeLbs": 8335.0,
+      "volumeKg": 3790.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-08-14",
+      "volumeLbs": 6165.0,
+      "volumeKg": 2765.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-08-17",
+      "volumeLbs": 8480.0,
+      "volumeKg": 3797.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-08-19",
+      "volumeLbs": 8015.0,
+      "volumeKg": 3647.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-08-21",
+      "volumeLbs": 9110.0,
+      "volumeKg": 4135.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-08-26",
+      "volumeLbs": 7825.0,
+      "volumeKg": 3525.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-08-28",
+      "volumeLbs": 7785.0,
+      "volumeKg": 3535.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-08-31",
+      "volumeLbs": 8537.5,
+      "volumeKg": 3870.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-09-02",
+      "volumeLbs": 5575.0,
+      "volumeKg": 2525.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-09-04",
+      "volumeLbs": 9385.0,
+      "volumeKg": 4240.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-09-07",
+      "volumeLbs": 7120.0,
+      "volumeKg": 3225.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-09-09",
+      "volumeLbs": 7947.5,
+      "volumeKg": 3597.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-09-11",
+      "volumeLbs": 7550.0,
+      "volumeKg": 3445.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-09-14",
+      "volumeLbs": 10100.0,
+      "volumeKg": 4565.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-09-16",
+      "volumeLbs": 4697.5,
+      "volumeKg": 2122.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-09-18",
+      "volumeLbs": 5265.0,
+      "volumeKg": 2370.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-09-23",
+      "volumeLbs": 4685.0,
+      "volumeKg": 2130.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-09-28",
+      "volumeLbs": 4560.0,
+      "volumeKg": 2072.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-10-05",
+      "volumeLbs": 5475.0,
+      "volumeKg": 2475.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-10-07",
+      "volumeLbs": 1825.0,
+      "volumeKg": 825.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-10-09",
+      "volumeLbs": 5370.0,
+      "volumeKg": 2445.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-10-12",
+      "volumeLbs": 6970.0,
+      "volumeKg": 3142.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-10-14",
+      "volumeLbs": 6015.0,
+      "volumeKg": 2720.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-10-16",
+      "volumeLbs": 5775.0,
+      "volumeKg": 2625.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-10-28",
+      "volumeLbs": 8600.0,
+      "volumeKg": 3852.5,
+      "workouts": 2
+    },
+    {
+      "date": "2026-10-30",
+      "volumeLbs": 7340.0,
+      "volumeKg": 3322.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-11-02",
+      "volumeLbs": 6220.0,
+      "volumeKg": 2837.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-11-04",
+      "volumeLbs": 6470.0,
+      "volumeKg": 2910.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-11-09",
+      "volumeLbs": 6210.0,
+      "volumeKg": 2822.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-11-11",
+      "volumeLbs": 5740.0,
+      "volumeKg": 2605.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-11-13",
+      "volumeLbs": 7465.0,
+      "volumeKg": 3405.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-11-16",
+      "volumeLbs": 7070.0,
+      "volumeKg": 3165.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-11-25",
+      "volumeLbs": 6250.0,
+      "volumeKg": 2837.5,
+      "workouts": 1
+    },
+    {
+      "date": "2026-11-27",
+      "volumeLbs": 6635.0,
+      "volumeKg": 3010.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-11-30",
+      "volumeLbs": 6810.0,
+      "volumeKg": 3085.0,
+      "workouts": 1
+    },
+    {
+      "date": "2026-12-02",
+      "volumeLbs": 6415.0,
+      "volumeKg": 2907.5,
+      "workouts": 1
     }
   ],
   "workoutCalendar": {
@@ -10990,14 +11524,459 @@
       "count": 1,
       "volumeLbs": 9520.0,
       "volumeKg": 4300.0
+    },
+    "2026-03-23": {
+      "count": 1,
+      "volumeLbs": 8882.5,
+      "volumeKg": 4002.5
+    },
+    "2026-03-25": {
+      "count": 1,
+      "volumeLbs": 7955.0,
+      "volumeKg": 3615.0
+    },
+    "2026-03-27": {
+      "count": 1,
+      "volumeLbs": 9835.0,
+      "volumeKg": 4492.5
+    },
+    "2026-03-30": {
+      "count": 1,
+      "volumeLbs": 12042.5,
+      "volumeKg": 5477.5
+    },
+    "2026-04-01": {
+      "count": 1,
+      "volumeLbs": 7045.0,
+      "volumeKg": 3205.0
+    },
+    "2026-04-03": {
+      "count": 1,
+      "volumeLbs": 10265.0,
+      "volumeKg": 4645.0
+    },
+    "2026-04-06": {
+      "count": 1,
+      "volumeLbs": 6052.5,
+      "volumeKg": 2737.5
+    },
+    "2026-04-08": {
+      "count": 1,
+      "volumeLbs": 9452.5,
+      "volumeKg": 4285.0
+    },
+    "2026-04-10": {
+      "count": 1,
+      "volumeLbs": 1025.0,
+      "volumeKg": 467.5
+    },
+    "2026-04-20": {
+      "count": 1,
+      "volumeLbs": 6480.0,
+      "volumeKg": 2920.0
+    },
+    "2026-04-22": {
+      "count": 1,
+      "volumeLbs": 6340.0,
+      "volumeKg": 2870.0
+    },
+    "2026-04-24": {
+      "count": 1,
+      "volumeLbs": 3860.0,
+      "volumeKg": 1760.0
+    },
+    "2026-04-27": {
+      "count": 1,
+      "volumeLbs": 7225.0,
+      "volumeKg": 3297.5
+    },
+    "2026-04-29": {
+      "count": 1,
+      "volumeLbs": 5955.0,
+      "volumeKg": 2687.5
+    },
+    "2026-05-01": {
+      "count": 1,
+      "volumeLbs": 6540.0,
+      "volumeKg": 2957.5
+    },
+    "2026-05-04": {
+      "count": 1,
+      "volumeLbs": 8730.0,
+      "volumeKg": 3950.0
+    },
+    "2026-05-06": {
+      "count": 1,
+      "volumeLbs": 7007.5,
+      "volumeKg": 3202.5
+    },
+    "2026-05-08": {
+      "count": 1,
+      "volumeLbs": 8375.0,
+      "volumeKg": 3780.0
+    },
+    "2026-05-11": {
+      "count": 1,
+      "volumeLbs": 8245.0,
+      "volumeKg": 3702.5
+    },
+    "2026-05-13": {
+      "count": 1,
+      "volumeLbs": 8465.0,
+      "volumeKg": 3847.5
+    },
+    "2026-05-15": {
+      "count": 1,
+      "volumeLbs": 8010.0,
+      "volumeKg": 3650.0
+    },
+    "2026-05-18": {
+      "count": 1,
+      "volumeLbs": 9830.0,
+      "volumeKg": 4462.5
+    },
+    "2026-05-20": {
+      "count": 1,
+      "volumeLbs": 8330.0,
+      "volumeKg": 3755.0
+    },
+    "2026-05-22": {
+      "count": 1,
+      "volumeLbs": 10080.0,
+      "volumeKg": 4562.5
+    },
+    "2026-05-25": {
+      "count": 1,
+      "volumeLbs": 5415.0,
+      "volumeKg": 2445.0
+    },
+    "2026-05-27": {
+      "count": 1,
+      "volumeLbs": 10280.0,
+      "volumeKg": 4625.0
+    },
+    "2026-05-29": {
+      "count": 1,
+      "volumeLbs": 8117.5,
+      "volumeKg": 3637.5
+    },
+    "2026-06-01": {
+      "count": 1,
+      "volumeLbs": 9660.0,
+      "volumeKg": 4372.5
+    },
+    "2026-06-03": {
+      "count": 1,
+      "volumeLbs": 4900.0,
+      "volumeKg": 2230.0
+    },
+    "2026-06-08": {
+      "count": 1,
+      "volumeLbs": 9210.0,
+      "volumeKg": 4152.5
+    },
+    "2026-06-10": {
+      "count": 1,
+      "volumeLbs": 6217.5,
+      "volumeKg": 2810.0
+    },
+    "2026-06-12": {
+      "count": 1,
+      "volumeLbs": 8485.0,
+      "volumeKg": 3875.0
+    },
+    "2026-06-15": {
+      "count": 1,
+      "volumeLbs": 6365.0,
+      "volumeKg": 2897.5
+    },
+    "2026-06-17": {
+      "count": 1,
+      "volumeLbs": 7730.0,
+      "volumeKg": 3472.5
+    },
+    "2026-06-19": {
+      "count": 1,
+      "volumeLbs": 9905.0,
+      "volumeKg": 4495.0
+    },
+    "2026-06-22": {
+      "count": 1,
+      "volumeLbs": 8892.5,
+      "volumeKg": 4012.5
+    },
+    "2026-06-24": {
+      "count": 1,
+      "volumeLbs": 8980.0,
+      "volumeKg": 4032.5
+    },
+    "2026-06-26": {
+      "count": 1,
+      "volumeLbs": 6720.0,
+      "volumeKg": 3055.0
+    },
+    "2026-06-29": {
+      "count": 1,
+      "volumeLbs": 6785.0,
+      "volumeKg": 3082.5
+    },
+    "2026-07-01": {
+      "count": 1,
+      "volumeLbs": 6630.0,
+      "volumeKg": 2995.0
+    },
+    "2026-07-03": {
+      "count": 1,
+      "volumeLbs": 7470.0,
+      "volumeKg": 3362.5
+    },
+    "2026-07-06": {
+      "count": 1,
+      "volumeLbs": 7905.0,
+      "volumeKg": 3595.0
+    },
+    "2026-07-08": {
+      "count": 1,
+      "volumeLbs": 6060.0,
+      "volumeKg": 2727.5
+    },
+    "2026-07-10": {
+      "count": 1,
+      "volumeLbs": 2545.0,
+      "volumeKg": 1165.0
+    },
+    "2026-07-22": {
+      "count": 1,
+      "volumeLbs": 3060.0,
+      "volumeKg": 1385.0
+    },
+    "2026-07-24": {
+      "count": 1,
+      "volumeLbs": 2850.0,
+      "volumeKg": 1305.0
+    },
+    "2026-07-27": {
+      "count": 1,
+      "volumeLbs": 5415.0,
+      "volumeKg": 2467.5
+    },
+    "2026-07-29": {
+      "count": 1,
+      "volumeLbs": 8330.0,
+      "volumeKg": 3762.5
+    },
+    "2026-07-31": {
+      "count": 1,
+      "volumeLbs": 6860.0,
+      "volumeKg": 3142.5
+    },
+    "2026-08-03": {
+      "count": 1,
+      "volumeLbs": 7825.0,
+      "volumeKg": 3515.0
+    },
+    "2026-08-05": {
+      "count": 1,
+      "volumeLbs": 7015.0,
+      "volumeKg": 3170.0
+    },
+    "2026-08-07": {
+      "count": 1,
+      "volumeLbs": 6690.0,
+      "volumeKg": 2987.5
+    },
+    "2026-08-10": {
+      "count": 1,
+      "volumeLbs": 7540.0,
+      "volumeKg": 3397.5
+    },
+    "2026-08-12": {
+      "count": 1,
+      "volumeLbs": 8335.0,
+      "volumeKg": 3790.0
+    },
+    "2026-08-14": {
+      "count": 1,
+      "volumeLbs": 6165.0,
+      "volumeKg": 2765.0
+    },
+    "2026-08-17": {
+      "count": 1,
+      "volumeLbs": 8480.0,
+      "volumeKg": 3797.5
+    },
+    "2026-08-19": {
+      "count": 1,
+      "volumeLbs": 8015.0,
+      "volumeKg": 3647.5
+    },
+    "2026-08-21": {
+      "count": 1,
+      "volumeLbs": 9110.0,
+      "volumeKg": 4135.0
+    },
+    "2026-08-26": {
+      "count": 1,
+      "volumeLbs": 7825.0,
+      "volumeKg": 3525.0
+    },
+    "2026-08-28": {
+      "count": 1,
+      "volumeLbs": 7785.0,
+      "volumeKg": 3535.0
+    },
+    "2026-08-31": {
+      "count": 1,
+      "volumeLbs": 8537.5,
+      "volumeKg": 3870.0
+    },
+    "2026-09-02": {
+      "count": 1,
+      "volumeLbs": 5575.0,
+      "volumeKg": 2525.0
+    },
+    "2026-09-04": {
+      "count": 1,
+      "volumeLbs": 9385.0,
+      "volumeKg": 4240.0
+    },
+    "2026-09-07": {
+      "count": 1,
+      "volumeLbs": 7120.0,
+      "volumeKg": 3225.0
+    },
+    "2026-09-09": {
+      "count": 1,
+      "volumeLbs": 7947.5,
+      "volumeKg": 3597.5
+    },
+    "2026-09-11": {
+      "count": 1,
+      "volumeLbs": 7550.0,
+      "volumeKg": 3445.0
+    },
+    "2026-09-14": {
+      "count": 1,
+      "volumeLbs": 10100.0,
+      "volumeKg": 4565.0
+    },
+    "2026-09-16": {
+      "count": 1,
+      "volumeLbs": 4697.5,
+      "volumeKg": 2122.5
+    },
+    "2026-09-18": {
+      "count": 1,
+      "volumeLbs": 5265.0,
+      "volumeKg": 2370.0
+    },
+    "2026-09-23": {
+      "count": 1,
+      "volumeLbs": 4685.0,
+      "volumeKg": 2130.0
+    },
+    "2026-09-28": {
+      "count": 1,
+      "volumeLbs": 4560.0,
+      "volumeKg": 2072.5
+    },
+    "2026-10-05": {
+      "count": 1,
+      "volumeLbs": 5475.0,
+      "volumeKg": 2475.0
+    },
+    "2026-10-07": {
+      "count": 1,
+      "volumeLbs": 1825.0,
+      "volumeKg": 825.0
+    },
+    "2026-10-09": {
+      "count": 1,
+      "volumeLbs": 5370.0,
+      "volumeKg": 2445.0
+    },
+    "2026-10-12": {
+      "count": 1,
+      "volumeLbs": 6970.0,
+      "volumeKg": 3142.5
+    },
+    "2026-10-14": {
+      "count": 1,
+      "volumeLbs": 6015.0,
+      "volumeKg": 2720.0
+    },
+    "2026-10-16": {
+      "count": 1,
+      "volumeLbs": 5775.0,
+      "volumeKg": 2625.0
+    },
+    "2026-10-28": {
+      "count": 2,
+      "volumeLbs": 8600.0,
+      "volumeKg": 3852.5
+    },
+    "2026-10-30": {
+      "count": 1,
+      "volumeLbs": 7340.0,
+      "volumeKg": 3322.5
+    },
+    "2026-11-02": {
+      "count": 1,
+      "volumeLbs": 6220.0,
+      "volumeKg": 2837.5
+    },
+    "2026-11-04": {
+      "count": 1,
+      "volumeLbs": 6470.0,
+      "volumeKg": 2910.0
+    },
+    "2026-11-09": {
+      "count": 1,
+      "volumeLbs": 6210.0,
+      "volumeKg": 2822.5
+    },
+    "2026-11-11": {
+      "count": 1,
+      "volumeLbs": 5740.0,
+      "volumeKg": 2605.0
+    },
+    "2026-11-13": {
+      "count": 1,
+      "volumeLbs": 7465.0,
+      "volumeKg": 3405.0
+    },
+    "2026-11-16": {
+      "count": 1,
+      "volumeLbs": 7070.0,
+      "volumeKg": 3165.0
+    },
+    "2026-11-25": {
+      "count": 1,
+      "volumeLbs": 6250.0,
+      "volumeKg": 2837.5
+    },
+    "2026-11-27": {
+      "count": 1,
+      "volumeLbs": 6635.0,
+      "volumeKg": 3010.0
+    },
+    "2026-11-30": {
+      "count": 1,
+      "volumeLbs": 6810.0,
+      "volumeKg": 3085.0
+    },
+    "2026-12-02": {
+      "count": 1,
+      "volumeLbs": 6415.0,
+      "volumeKg": 2907.5
     }
   },
   "exerciseProgress": {
     "Bench Press": {
-      "totalVolumeLbs": 2243817.5,
-      "totalVolumeKg": 1016217.5,
+      "totalVolumeLbs": 2349802.5,
+      "totalVolumeKg": 1064087.5,
       "firstPerformed": "2019-01-24",
-      "lastPerformed": "2026-03-20",
+      "lastPerformed": "2026-11-30",
       "prs": [
         {
           "date": "2019-11-21",
@@ -11064,14 +12043,32 @@
           "weightLbs": 197.5,
           "weightKg": 90.0,
           "reps": 10
+        },
+        {
+          "date": "2026-05-08",
+          "weightLbs": 120.0,
+          "weightKg": 55.0,
+          "reps": 11
+        },
+        {
+          "date": "2026-05-13",
+          "weightLbs": 125.0,
+          "weightKg": 57.5,
+          "reps": 14
+        },
+        {
+          "date": "2026-05-22",
+          "weightLbs": 135.0,
+          "weightKg": 60.0,
+          "reps": 13
         }
       ]
     },
     "Squat": {
-      "totalVolumeLbs": 1879810.0,
-      "totalVolumeKg": 849535.0,
+      "totalVolumeLbs": 2119520.0,
+      "totalVolumeKg": 958005.0,
       "firstPerformed": "2019-01-24",
-      "lastPerformed": "2026-03-20",
+      "lastPerformed": "2026-11-30",
       "prs": [
         {
           "date": "2019-04-17",
@@ -11142,10 +12139,10 @@
       ]
     },
     "Deadlift": {
-      "totalVolumeLbs": 1382100.0,
-      "totalVolumeKg": 625377.5,
+      "totalVolumeLbs": 1512920.0,
+      "totalVolumeKg": 684587.5,
       "firstPerformed": "2019-01-26",
-      "lastPerformed": "2026-03-18",
+      "lastPerformed": "2026-12-02",
       "prs": [
         {
           "date": "2019-09-11",
@@ -11216,10 +12213,10 @@
       ]
     },
     "Overhead Press": {
-      "totalVolumeLbs": 820650.0,
-      "totalVolumeKg": 371702.5,
+      "totalVolumeLbs": 895712.5,
+      "totalVolumeKg": 405707.5,
       "firstPerformed": "2019-01-26",
-      "lastPerformed": "2026-03-18",
+      "lastPerformed": "2026-12-02",
       "prs": [
         {
           "date": "2020-04-13",
@@ -11395,6 +12392,38 @@
         }
       ]
     },
+    "Curls": {
+      "totalVolumeLbs": 93825.0,
+      "totalVolumeKg": 42725.0,
+      "firstPerformed": "2019-08-30",
+      "lastPerformed": "2026-11-30",
+      "prs": [
+        {
+          "date": "2021-01-22",
+          "weightLbs": 25.0,
+          "weightKg": 12.5,
+          "reps": 8
+        },
+        {
+          "date": "2025-08-18",
+          "weightLbs": 45.0,
+          "weightKg": 20.0,
+          "reps": 12
+        },
+        {
+          "date": "2026-02-25",
+          "weightLbs": 45.0,
+          "weightKg": 20.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-03-16",
+          "weightLbs": 82.5,
+          "weightKg": 37.5,
+          "reps": 10
+        }
+      ]
+    },
     "Close Grip Bench Press": {
       "totalVolumeLbs": 91245.0,
       "totalVolumeKg": 41305.0,
@@ -11445,34 +12474,52 @@
         }
       ]
     },
-    "Curls": {
-      "totalVolumeLbs": 44725.0,
-      "totalVolumeKg": 20425.0,
-      "firstPerformed": "2019-08-30",
-      "lastPerformed": "2026-03-20",
+    "Chinups": {
+      "totalVolumeLbs": 62655.0,
+      "totalVolumeKg": 28535.0,
+      "firstPerformed": "2019-04-15",
+      "lastPerformed": "2026-12-02",
       "prs": [
         {
-          "date": "2021-01-22",
+          "date": "2019-05-27",
+          "weightLbs": 0,
+          "weightKg": 0,
+          "reps": 6
+        },
+        {
+          "date": "2019-05-27",
+          "weightLbs": 0,
+          "weightKg": 0,
+          "reps": 4
+        },
+        {
+          "date": "2019-07-29",
+          "weightLbs": 0,
+          "weightKg": 0,
+          "reps": 9
+        },
+        {
+          "date": "2019-08-08",
           "weightLbs": 25.0,
           "weightKg": 12.5,
           "reps": 8
         },
         {
-          "date": "2025-08-18",
-          "weightLbs": 45.0,
-          "weightKg": 20.0,
-          "reps": 12
-        },
-        {
-          "date": "2026-02-25",
-          "weightLbs": 45.0,
-          "weightKg": 20.0,
+          "date": "2019-08-12",
+          "weightLbs": 25.0,
+          "weightKg": 12.5,
           "reps": 5
         },
         {
-          "date": "2026-03-16",
-          "weightLbs": 82.5,
-          "weightKg": 37.5,
+          "date": "2019-09-23",
+          "weightLbs": 45.0,
+          "weightKg": 20.0,
+          "reps": 7
+        },
+        {
+          "date": "2026-03-27",
+          "weightLbs": 70.0,
+          "weightKg": 32.5,
           "reps": 10
         }
       ]
@@ -11538,56 +12585,6 @@
           "weightLbs": 25.0,
           "weightKg": 12.5,
           "reps": 20
-        }
-      ]
-    },
-    "Chinups": {
-      "totalVolumeLbs": 29655.0,
-      "totalVolumeKg": 13535.0,
-      "firstPerformed": "2019-04-15",
-      "lastPerformed": "2026-03-18",
-      "prs": [
-        {
-          "date": "2019-05-27",
-          "weightLbs": 0,
-          "weightKg": 0,
-          "reps": 6
-        },
-        {
-          "date": "2019-05-27",
-          "weightLbs": 0,
-          "weightKg": 0,
-          "reps": 4
-        },
-        {
-          "date": "2019-07-29",
-          "weightLbs": 0,
-          "weightKg": 0,
-          "reps": 9
-        },
-        {
-          "date": "2019-08-08",
-          "weightLbs": 25.0,
-          "weightKg": 12.5,
-          "reps": 8
-        },
-        {
-          "date": "2019-08-12",
-          "weightLbs": 25.0,
-          "weightKg": 12.5,
-          "reps": 5
-        },
-        {
-          "date": "2019-09-23",
-          "weightLbs": 45.0,
-          "weightKg": 20.0,
-          "reps": 7
-        },
-        {
-          "date": "2026-03-18",
-          "weightLbs": 65.0,
-          "weightKg": 30.0,
-          "reps": 10
         }
       ]
     },
@@ -15013,6 +16010,446 @@
           "actualWeightLbs": 270.0,
           "actualWeightKg": 122.5,
           "reps": 5
+        },
+        {
+          "date": "2026-03-23",
+          "e1rmLbs": 320.83,
+          "e1rmKg": 145.83,
+          "actualWeightLbs": 275.0,
+          "actualWeightKg": 125.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-03-27",
+          "e1rmLbs": 345.33,
+          "e1rmKg": 157.25,
+          "actualWeightLbs": 280.0,
+          "actualWeightKg": 127.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-03-30",
+          "e1rmLbs": 361.0,
+          "e1rmKg": 164.67,
+          "actualWeightLbs": 285.0,
+          "actualWeightKg": 130.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-04-03",
+          "e1rmLbs": 367.33,
+          "e1rmKg": 167.83,
+          "actualWeightLbs": 290.0,
+          "actualWeightKg": 132.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-04-06",
+          "e1rmLbs": 324.5,
+          "e1rmKg": 148.5,
+          "actualWeightLbs": 295.0,
+          "actualWeightKg": 135.0,
+          "reps": 3
+        },
+        {
+          "date": "2026-04-20",
+          "e1rmLbs": 239.17,
+          "e1rmKg": 107.92,
+          "actualWeightLbs": 205.0,
+          "actualWeightKg": 92.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-04-24",
+          "e1rmLbs": 215.83,
+          "e1rmKg": 99.17,
+          "actualWeightLbs": 185.0,
+          "actualWeightKg": 85.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-04-27",
+          "e1rmLbs": 234.33,
+          "e1rmKg": 107.67,
+          "actualWeightLbs": 185.0,
+          "actualWeightKg": 85.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-05-01",
+          "e1rmLbs": 221.67,
+          "e1rmKg": 99.17,
+          "actualWeightLbs": 190.0,
+          "actualWeightKg": 85.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-04",
+          "e1rmLbs": 240.5,
+          "e1rmKg": 107.92,
+          "actualWeightLbs": 195.0,
+          "actualWeightKg": 87.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-05-08",
+          "e1rmLbs": 240.0,
+          "e1rmKg": 108.0,
+          "actualWeightLbs": 200.0,
+          "actualWeightKg": 90.0,
+          "reps": 6
+        },
+        {
+          "date": "2026-05-11",
+          "e1rmLbs": 259.67,
+          "e1rmKg": 117.17,
+          "actualWeightLbs": 205.0,
+          "actualWeightKg": 92.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-05-15",
+          "e1rmLbs": 245.0,
+          "e1rmKg": 110.83,
+          "actualWeightLbs": 210.0,
+          "actualWeightKg": 95.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-18",
+          "e1rmLbs": 278.67,
+          "e1rmKg": 126.67,
+          "actualWeightLbs": 220.0,
+          "actualWeightKg": 100.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-05-22",
+          "e1rmLbs": 285.0,
+          "e1rmKg": 129.83,
+          "actualWeightLbs": 225.0,
+          "actualWeightKg": 102.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-05-25",
+          "e1rmLbs": 218.67,
+          "e1rmKg": 98.67,
+          "actualWeightLbs": 205.0,
+          "actualWeightKg": 92.5,
+          "reps": 2
+        },
+        {
+          "date": "2026-05-29",
+          "e1rmLbs": 259.67,
+          "e1rmKg": 117.17,
+          "actualWeightLbs": 205.0,
+          "actualWeightKg": 92.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-06-01",
+          "e1rmLbs": 259.0,
+          "e1rmKg": 117.17,
+          "actualWeightLbs": 210.0,
+          "actualWeightKg": 95.0,
+          "reps": 7
+        },
+        {
+          "date": "2026-06-08",
+          "e1rmLbs": 272.33,
+          "e1rmKg": 123.5,
+          "actualWeightLbs": 215.0,
+          "actualWeightKg": 97.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-06-10",
+          "e1rmLbs": 256.67,
+          "e1rmKg": 116.67,
+          "actualWeightLbs": 220.0,
+          "actualWeightKg": 100.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-15",
+          "e1rmLbs": 262.5,
+          "e1rmKg": 119.58,
+          "actualWeightLbs": 225.0,
+          "actualWeightKg": 102.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-19",
+          "e1rmLbs": 259.67,
+          "e1rmKg": 117.17,
+          "actualWeightLbs": 205.0,
+          "actualWeightKg": 92.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-06-22",
+          "e1rmLbs": 245.0,
+          "e1rmKg": 110.83,
+          "actualWeightLbs": 210.0,
+          "actualWeightKg": 95.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-26",
+          "e1rmLbs": 256.67,
+          "e1rmKg": 116.67,
+          "actualWeightLbs": 220.0,
+          "actualWeightKg": 100.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-29",
+          "e1rmLbs": 262.5,
+          "e1rmKg": 119.58,
+          "actualWeightLbs": 225.0,
+          "actualWeightKg": 102.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-07-03",
+          "e1rmLbs": 246.0,
+          "e1rmKg": 111.0,
+          "actualWeightLbs": 205.0,
+          "actualWeightKg": 92.5,
+          "reps": 6
+        },
+        {
+          "date": "2026-07-06",
+          "e1rmLbs": 266.0,
+          "e1rmKg": 120.33,
+          "actualWeightLbs": 210.0,
+          "actualWeightKg": 95.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-07-27",
+          "e1rmLbs": 204.17,
+          "e1rmKg": 93.33,
+          "actualWeightLbs": 175.0,
+          "actualWeightKg": 80.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-07-31",
+          "e1rmLbs": 222.0,
+          "e1rmKg": 102.0,
+          "actualWeightLbs": 185.0,
+          "actualWeightKg": 85.0,
+          "reps": 6
+        },
+        {
+          "date": "2026-08-03",
+          "e1rmLbs": 240.67,
+          "e1rmKg": 107.67,
+          "actualWeightLbs": 190.0,
+          "actualWeightKg": 85.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-08-07",
+          "e1rmLbs": 240.5,
+          "e1rmKg": 107.92,
+          "actualWeightLbs": 195.0,
+          "actualWeightKg": 87.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-08-10",
+          "e1rmLbs": 253.33,
+          "e1rmKg": 114.0,
+          "actualWeightLbs": 200.0,
+          "actualWeightKg": 90.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-08-14",
+          "e1rmLbs": 259.67,
+          "e1rmKg": 117.17,
+          "actualWeightLbs": 205.0,
+          "actualWeightKg": 92.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-08-17",
+          "e1rmLbs": 259.0,
+          "e1rmKg": 117.17,
+          "actualWeightLbs": 210.0,
+          "actualWeightKg": 95.0,
+          "reps": 7
+        },
+        {
+          "date": "2026-08-21",
+          "e1rmLbs": 265.17,
+          "e1rmKg": 120.25,
+          "actualWeightLbs": 215.0,
+          "actualWeightKg": 97.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-08-28",
+          "e1rmLbs": 256.67,
+          "e1rmKg": 116.67,
+          "actualWeightLbs": 220.0,
+          "actualWeightKg": 100.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-08-31",
+          "e1rmLbs": 262.5,
+          "e1rmKg": 119.58,
+          "actualWeightLbs": 225.0,
+          "actualWeightKg": 102.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-09-04",
+          "e1rmLbs": 291.33,
+          "e1rmKg": 133.0,
+          "actualWeightLbs": 230.0,
+          "actualWeightKg": 105.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-09-07",
+          "e1rmLbs": 274.17,
+          "e1rmKg": 125.42,
+          "actualWeightLbs": 235.0,
+          "actualWeightKg": 107.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-09-11",
+          "e1rmLbs": 280.0,
+          "e1rmKg": 128.33,
+          "actualWeightLbs": 240.0,
+          "actualWeightKg": 110.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-09-14",
+          "e1rmLbs": 302.17,
+          "e1rmKg": 135.67,
+          "actualWeightLbs": 245.0,
+          "actualWeightKg": 110.0,
+          "reps": 7
+        },
+        {
+          "date": "2026-09-18",
+          "e1rmLbs": 291.67,
+          "e1rmKg": 131.25,
+          "actualWeightLbs": 250.0,
+          "actualWeightKg": 112.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-09-28",
+          "e1rmLbs": 262.5,
+          "e1rmKg": 119.58,
+          "actualWeightLbs": 225.0,
+          "actualWeightKg": 102.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-10-05",
+          "e1rmLbs": 268.33,
+          "e1rmKg": 122.5,
+          "actualWeightLbs": 230.0,
+          "actualWeightKg": 105.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-10-09",
+          "e1rmLbs": 259.67,
+          "e1rmKg": 117.17,
+          "actualWeightLbs": 205.0,
+          "actualWeightKg": 92.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-10-12",
+          "e1rmLbs": 266.0,
+          "e1rmKg": 120.33,
+          "actualWeightLbs": 210.0,
+          "actualWeightKg": 95.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-10-16",
+          "e1rmLbs": 272.33,
+          "e1rmKg": 123.5,
+          "actualWeightLbs": 215.0,
+          "actualWeightKg": 97.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-10-28",
+          "e1rmLbs": 203.5,
+          "e1rmKg": 93.5,
+          "actualWeightLbs": 185.0,
+          "actualWeightKg": 85.0,
+          "reps": 3
+        },
+        {
+          "date": "2026-10-30",
+          "e1rmLbs": 262.5,
+          "e1rmKg": 119.58,
+          "actualWeightLbs": 225.0,
+          "actualWeightKg": 102.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-11-02",
+          "e1rmLbs": 268.33,
+          "e1rmKg": 122.5,
+          "actualWeightLbs": 230.0,
+          "actualWeightKg": 105.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-11-09",
+          "e1rmLbs": 274.17,
+          "e1rmKg": 125.42,
+          "actualWeightLbs": 235.0,
+          "actualWeightKg": 107.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-11-13",
+          "e1rmLbs": 296.0,
+          "e1rmKg": 135.67,
+          "actualWeightLbs": 240.0,
+          "actualWeightKg": 110.0,
+          "reps": 7
+        },
+        {
+          "date": "2026-11-16",
+          "e1rmLbs": 310.33,
+          "e1rmKg": 139.33,
+          "actualWeightLbs": 245.0,
+          "actualWeightKg": 110.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-11-27",
+          "e1rmLbs": 300.0,
+          "e1rmKg": 135.0,
+          "actualWeightLbs": 250.0,
+          "actualWeightKg": 112.5,
+          "reps": 6
+        },
+        {
+          "date": "2026-11-30",
+          "e1rmLbs": 297.5,
+          "e1rmKg": 134.17,
+          "actualWeightLbs": 255.0,
+          "actualWeightKg": 115.0,
+          "reps": 5
         }
       ]
     },
@@ -18274,6 +19711,326 @@
           "actualWeightLbs": 182.5,
           "actualWeightKg": 82.5,
           "reps": 6
+        },
+        {
+          "date": "2026-03-25",
+          "e1rmLbs": 228.17,
+          "e1rmKg": 104.83,
+          "actualWeightLbs": 185.0,
+          "actualWeightKg": 85.0,
+          "reps": 7
+        },
+        {
+          "date": "2026-03-30",
+          "e1rmLbs": 231.25,
+          "e1rmKg": 104.83,
+          "actualWeightLbs": 187.5,
+          "actualWeightKg": 85.0,
+          "reps": 7
+        },
+        {
+          "date": "2026-04-03",
+          "e1rmLbs": 234.33,
+          "e1rmKg": 104.83,
+          "actualWeightLbs": 190.0,
+          "actualWeightKg": 85.0,
+          "reps": 7
+        },
+        {
+          "date": "2026-04-08",
+          "e1rmLbs": 224.58,
+          "e1rmKg": 102.08,
+          "actualWeightLbs": 192.5,
+          "actualWeightKg": 87.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-04-20",
+          "e1rmLbs": 181.5,
+          "e1rmKg": 82.5,
+          "actualWeightLbs": 165.0,
+          "actualWeightKg": 75.0,
+          "reps": 3
+        },
+        {
+          "date": "2026-04-29",
+          "e1rmLbs": 145.83,
+          "e1rmKg": 67.08,
+          "actualWeightLbs": 125.0,
+          "actualWeightKg": 57.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-04",
+          "e1rmLbs": 134.17,
+          "e1rmKg": 61.25,
+          "actualWeightLbs": 115.0,
+          "actualWeightKg": 52.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-08",
+          "e1rmLbs": 140.0,
+          "e1rmKg": 64.17,
+          "actualWeightLbs": 120.0,
+          "actualWeightKg": 55.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-13",
+          "e1rmLbs": 145.83,
+          "e1rmKg": 67.08,
+          "actualWeightLbs": 125.0,
+          "actualWeightKg": 57.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-18",
+          "e1rmLbs": 151.67,
+          "e1rmKg": 70.0,
+          "actualWeightLbs": 130.0,
+          "actualWeightKg": 60.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-22",
+          "e1rmLbs": 157.5,
+          "e1rmKg": 70.0,
+          "actualWeightLbs": 135.0,
+          "actualWeightKg": 60.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-27",
+          "e1rmLbs": 163.33,
+          "e1rmKg": 72.92,
+          "actualWeightLbs": 140.0,
+          "actualWeightKg": 62.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-01",
+          "e1rmLbs": 169.17,
+          "e1rmKg": 75.83,
+          "actualWeightLbs": 145.0,
+          "actualWeightKg": 65.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-08",
+          "e1rmLbs": 190.0,
+          "e1rmKg": 85.5,
+          "actualWeightLbs": 150.0,
+          "actualWeightKg": 67.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-06-12",
+          "e1rmLbs": 177.92,
+          "e1rmKg": 81.67,
+          "actualWeightLbs": 152.5,
+          "actualWeightKg": 70.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-19",
+          "e1rmLbs": 183.75,
+          "e1rmKg": 84.58,
+          "actualWeightLbs": 157.5,
+          "actualWeightKg": 72.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-24",
+          "e1rmLbs": 205.83,
+          "e1rmKg": 91.83,
+          "actualWeightLbs": 162.5,
+          "actualWeightKg": 72.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-06-29",
+          "e1rmLbs": 192.5,
+          "e1rmKg": 87.5,
+          "actualWeightLbs": 165.0,
+          "actualWeightKg": 75.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-07-03",
+          "e1rmLbs": 175.0,
+          "e1rmKg": 78.75,
+          "actualWeightLbs": 150.0,
+          "actualWeightKg": 67.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-07-08",
+          "e1rmLbs": 157.5,
+          "e1rmKg": 70.0,
+          "actualWeightLbs": 135.0,
+          "actualWeightKg": 60.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-07-24",
+          "e1rmLbs": 140.0,
+          "e1rmKg": 64.17,
+          "actualWeightLbs": 120.0,
+          "actualWeightKg": 55.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-07-29",
+          "e1rmLbs": 139.33,
+          "e1rmKg": 63.33,
+          "actualWeightLbs": 110.0,
+          "actualWeightKg": 50.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-08-03",
+          "e1rmLbs": 142.5,
+          "e1rmKg": 63.33,
+          "actualWeightLbs": 112.5,
+          "actualWeightKg": 50.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-08-07",
+          "e1rmLbs": 166.5,
+          "e1rmKg": 74.0,
+          "actualWeightLbs": 135.0,
+          "actualWeightKg": 60.0,
+          "reps": 7
+        },
+        {
+          "date": "2026-08-12",
+          "e1rmLbs": 174.17,
+          "e1rmKg": 79.17,
+          "actualWeightLbs": 137.5,
+          "actualWeightKg": 62.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-08-17",
+          "e1rmLbs": 177.33,
+          "e1rmKg": 79.17,
+          "actualWeightLbs": 140.0,
+          "actualWeightKg": 62.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-08-21",
+          "e1rmLbs": 180.5,
+          "e1rmKg": 82.33,
+          "actualWeightLbs": 142.5,
+          "actualWeightKg": 65.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-08-26",
+          "e1rmLbs": 169.17,
+          "e1rmKg": 75.83,
+          "actualWeightLbs": 145.0,
+          "actualWeightKg": 65.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-08-31",
+          "e1rmLbs": 185.0,
+          "e1rmKg": 83.25,
+          "actualWeightLbs": 150.0,
+          "actualWeightKg": 67.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-09-04",
+          "e1rmLbs": 180.83,
+          "e1rmKg": 81.67,
+          "actualWeightLbs": 155.0,
+          "actualWeightKg": 70.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-09-09",
+          "e1rmLbs": 183.75,
+          "e1rmKg": 84.58,
+          "actualWeightLbs": 157.5,
+          "actualWeightKg": 72.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-09-14",
+          "e1rmLbs": 186.67,
+          "e1rmKg": 84.58,
+          "actualWeightLbs": 160.0,
+          "actualWeightKg": 72.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-09-18",
+          "e1rmLbs": 192.5,
+          "e1rmKg": 87.5,
+          "actualWeightLbs": 165.0,
+          "actualWeightKg": 75.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-10-05",
+          "e1rmLbs": 93.5,
+          "e1rmKg": 41.25,
+          "actualWeightLbs": 85.0,
+          "actualWeightKg": 37.5,
+          "reps": 3
+        },
+        {
+          "date": "2026-10-14",
+          "e1rmLbs": 52.5,
+          "e1rmKg": 23.33,
+          "actualWeightLbs": 45.0,
+          "actualWeightKg": 20.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-10-30",
+          "e1rmLbs": 105.0,
+          "e1rmKg": 46.67,
+          "actualWeightLbs": 90.0,
+          "actualWeightKg": 40.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-11-04",
+          "e1rmLbs": 52.5,
+          "e1rmKg": 23.33,
+          "actualWeightLbs": 45.0,
+          "actualWeightKg": 20.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-11-13",
+          "e1rmLbs": 52.5,
+          "e1rmKg": 23.33,
+          "actualWeightLbs": 45.0,
+          "actualWeightKg": 20.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-11-25",
+          "e1rmLbs": 75.83,
+          "e1rmKg": 35.0,
+          "actualWeightLbs": 65.0,
+          "actualWeightKg": 30.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-11-30",
+          "e1rmLbs": 70.0,
+          "e1rmKg": 32.08,
+          "actualWeightLbs": 60.0,
+          "actualWeightKg": 27.5,
+          "reps": 5
         }
       ]
     },
@@ -20150,6 +21907,262 @@
           "e1rmKg": 142.5,
           "actualWeightLbs": 250.0,
           "actualWeightKg": 112.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-03-25",
+          "e1rmLbs": 306.0,
+          "e1rmKg": 138.0,
+          "actualWeightLbs": 255.0,
+          "actualWeightKg": 115.0,
+          "reps": 6
+        },
+        {
+          "date": "2026-04-01",
+          "e1rmLbs": 320.67,
+          "e1rmKg": 144.92,
+          "actualWeightLbs": 260.0,
+          "actualWeightKg": 117.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-04-08",
+          "e1rmLbs": 326.83,
+          "e1rmKg": 148.0,
+          "actualWeightLbs": 265.0,
+          "actualWeightKg": 120.0,
+          "reps": 7
+        },
+        {
+          "date": "2026-04-22",
+          "e1rmLbs": 277.5,
+          "e1rmKg": 126.42,
+          "actualWeightLbs": 225.0,
+          "actualWeightKg": 102.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-04-29",
+          "e1rmLbs": 268.33,
+          "e1rmKg": 122.5,
+          "actualWeightLbs": 230.0,
+          "actualWeightKg": 105.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-06",
+          "e1rmLbs": 215.83,
+          "e1rmKg": 99.17,
+          "actualWeightLbs": 185.0,
+          "actualWeightKg": 85.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-13",
+          "e1rmLbs": 310.33,
+          "e1rmKg": 139.33,
+          "actualWeightLbs": 245.0,
+          "actualWeightKg": 110.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-05-20",
+          "e1rmLbs": 316.67,
+          "e1rmKg": 142.5,
+          "actualWeightLbs": 250.0,
+          "actualWeightKg": 112.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-05-27",
+          "e1rmLbs": 256.67,
+          "e1rmKg": 116.67,
+          "actualWeightLbs": 220.0,
+          "actualWeightKg": 100.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-03",
+          "e1rmLbs": 256.67,
+          "e1rmKg": 116.67,
+          "actualWeightLbs": 220.0,
+          "actualWeightKg": 100.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-12",
+          "e1rmLbs": 280.0,
+          "e1rmKg": 128.33,
+          "actualWeightLbs": 240.0,
+          "actualWeightKg": 110.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-17",
+          "e1rmLbs": 221.67,
+          "e1rmKg": 99.17,
+          "actualWeightLbs": 190.0,
+          "actualWeightKg": 85.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-24",
+          "e1rmLbs": 323.0,
+          "e1rmKg": 145.67,
+          "actualWeightLbs": 255.0,
+          "actualWeightKg": 115.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-07-01",
+          "e1rmLbs": 329.33,
+          "e1rmKg": 148.83,
+          "actualWeightLbs": 260.0,
+          "actualWeightKg": 117.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-07-08",
+          "e1rmLbs": 309.17,
+          "e1rmKg": 140.0,
+          "actualWeightLbs": 265.0,
+          "actualWeightKg": 120.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-07-22",
+          "e1rmLbs": 342.0,
+          "e1rmKg": 155.17,
+          "actualWeightLbs": 270.0,
+          "actualWeightKg": 122.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-07-29",
+          "e1rmLbs": 339.17,
+          "e1rmKg": 154.17,
+          "actualWeightLbs": 275.0,
+          "actualWeightKg": 125.0,
+          "reps": 7
+        },
+        {
+          "date": "2026-08-05",
+          "e1rmLbs": 354.67,
+          "e1rmKg": 161.5,
+          "actualWeightLbs": 280.0,
+          "actualWeightKg": 127.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-08-12",
+          "e1rmLbs": 332.5,
+          "e1rmKg": 151.67,
+          "actualWeightLbs": 285.0,
+          "actualWeightKg": 130.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-08-19",
+          "e1rmLbs": 280.0,
+          "e1rmKg": 128.33,
+          "actualWeightLbs": 240.0,
+          "actualWeightKg": 110.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-08-26",
+          "e1rmLbs": 344.17,
+          "e1rmKg": 157.5,
+          "actualWeightLbs": 295.0,
+          "actualWeightKg": 135.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-09-02",
+          "e1rmLbs": 350.0,
+          "e1rmKg": 157.5,
+          "actualWeightLbs": 300.0,
+          "actualWeightKg": 135.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-09-09",
+          "e1rmLbs": 376.17,
+          "e1rmKg": 169.58,
+          "actualWeightLbs": 305.0,
+          "actualWeightKg": 137.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-09-16",
+          "e1rmLbs": 291.67,
+          "e1rmKg": 131.25,
+          "actualWeightLbs": 250.0,
+          "actualWeightKg": 112.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-09-23",
+          "e1rmLbs": 345.33,
+          "e1rmKg": 157.25,
+          "actualWeightLbs": 280.0,
+          "actualWeightKg": 127.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-10-07",
+          "e1rmLbs": 268.33,
+          "e1rmKg": 122.5,
+          "actualWeightLbs": 230.0,
+          "actualWeightKg": 105.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-10-14",
+          "e1rmLbs": 323.0,
+          "e1rmKg": 145.67,
+          "actualWeightLbs": 255.0,
+          "actualWeightKg": 115.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-10-28",
+          "e1rmLbs": 329.33,
+          "e1rmKg": 148.83,
+          "actualWeightLbs": 260.0,
+          "actualWeightKg": 117.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-11-04",
+          "e1rmLbs": 335.67,
+          "e1rmKg": 152.0,
+          "actualWeightLbs": 265.0,
+          "actualWeightKg": 120.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-11-11",
+          "e1rmLbs": 342.0,
+          "e1rmKg": 155.17,
+          "actualWeightLbs": 270.0,
+          "actualWeightKg": 122.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-11-25",
+          "e1rmLbs": 348.33,
+          "e1rmKg": 158.33,
+          "actualWeightLbs": 275.0,
+          "actualWeightKg": 125.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-12-02",
+          "e1rmLbs": 354.67,
+          "e1rmKg": 161.5,
+          "actualWeightLbs": 280.0,
+          "actualWeightKg": 127.5,
           "reps": 8
         }
       ]
@@ -22572,6 +24585,350 @@
           "actualWeightLbs": 115.0,
           "actualWeightKg": 52.5,
           "reps": 7
+        },
+        {
+          "date": "2026-03-23",
+          "e1rmLbs": 144.92,
+          "e1rmKg": 64.75,
+          "actualWeightLbs": 117.5,
+          "actualWeightKg": 52.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-03-27",
+          "e1rmLbs": 148.0,
+          "e1rmKg": 67.83,
+          "actualWeightLbs": 120.0,
+          "actualWeightKg": 55.0,
+          "reps": 7
+        },
+        {
+          "date": "2026-04-01",
+          "e1rmLbs": 154.17,
+          "e1rmKg": 70.92,
+          "actualWeightLbs": 125.0,
+          "actualWeightKg": 57.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-04-06",
+          "e1rmLbs": 148.75,
+          "e1rmKg": 67.08,
+          "actualWeightLbs": 127.5,
+          "actualWeightKg": 57.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-04-10",
+          "e1rmLbs": 134.17,
+          "e1rmKg": 61.25,
+          "actualWeightLbs": 115.0,
+          "actualWeightKg": 52.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-04-22",
+          "e1rmLbs": 117.17,
+          "e1rmKg": 52.42,
+          "actualWeightLbs": 95.0,
+          "actualWeightKg": 42.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-04-27",
+          "e1rmLbs": 123.5,
+          "e1rmKg": 57.0,
+          "actualWeightLbs": 97.5,
+          "actualWeightKg": 45.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-05-01",
+          "e1rmLbs": 116.67,
+          "e1rmKg": 52.5,
+          "actualWeightLbs": 100.0,
+          "actualWeightKg": 45.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-06",
+          "e1rmLbs": 119.58,
+          "e1rmKg": 55.42,
+          "actualWeightLbs": 102.5,
+          "actualWeightKg": 47.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-11",
+          "e1rmLbs": 122.5,
+          "e1rmKg": 55.42,
+          "actualWeightLbs": 105.0,
+          "actualWeightKg": 47.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-15",
+          "e1rmLbs": 136.17,
+          "e1rmKg": 63.33,
+          "actualWeightLbs": 107.5,
+          "actualWeightKg": 50.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-05-20",
+          "e1rmLbs": 139.33,
+          "e1rmKg": 63.33,
+          "actualWeightLbs": 110.0,
+          "actualWeightKg": 50.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-05-25",
+          "e1rmLbs": 131.25,
+          "e1rmKg": 58.33,
+          "actualWeightLbs": 112.5,
+          "actualWeightKg": 50.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-05-29",
+          "e1rmLbs": 144.92,
+          "e1rmKg": 64.75,
+          "actualWeightLbs": 117.5,
+          "actualWeightKg": 52.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-06-03",
+          "e1rmLbs": 140.0,
+          "e1rmKg": 64.17,
+          "actualWeightLbs": 120.0,
+          "actualWeightKg": 55.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-10",
+          "e1rmLbs": 142.92,
+          "e1rmKg": 64.17,
+          "actualWeightLbs": 122.5,
+          "actualWeightKg": 55.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-15",
+          "e1rmLbs": 145.83,
+          "e1rmKg": 67.08,
+          "actualWeightLbs": 125.0,
+          "actualWeightKg": 57.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-17",
+          "e1rmLbs": 141.83,
+          "e1rmKg": 64.75,
+          "actualWeightLbs": 115.0,
+          "actualWeightKg": 52.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-06-22",
+          "e1rmLbs": 137.08,
+          "e1rmKg": 61.25,
+          "actualWeightLbs": 117.5,
+          "actualWeightKg": 52.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-06-26",
+          "e1rmLbs": 140.0,
+          "e1rmKg": 64.17,
+          "actualWeightLbs": 120.0,
+          "actualWeightKg": 55.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-07-01",
+          "e1rmLbs": 128.33,
+          "e1rmKg": 58.33,
+          "actualWeightLbs": 110.0,
+          "actualWeightKg": 50.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-07-06",
+          "e1rmLbs": 116.67,
+          "e1rmKg": 52.5,
+          "actualWeightLbs": 100.0,
+          "actualWeightKg": 45.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-07-10",
+          "e1rmLbs": 119.58,
+          "e1rmKg": 55.42,
+          "actualWeightLbs": 102.5,
+          "actualWeightKg": 47.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-07-22",
+          "e1rmLbs": 90.0,
+          "e1rmKg": 40.0,
+          "actualWeightLbs": 90.0,
+          "actualWeightKg": 40.0,
+          "reps": 1
+        },
+        {
+          "date": "2026-07-27",
+          "e1rmLbs": 98.67,
+          "e1rmKg": 46.25,
+          "actualWeightLbs": 80.0,
+          "actualWeightKg": 37.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-07-31",
+          "e1rmLbs": 104.5,
+          "e1rmKg": 47.5,
+          "actualWeightLbs": 82.5,
+          "actualWeightKg": 37.5,
+          "reps": 8
+        },
+        {
+          "date": "2026-08-05",
+          "e1rmLbs": 99.17,
+          "e1rmKg": 43.75,
+          "actualWeightLbs": 85.0,
+          "actualWeightKg": 37.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-08-10",
+          "e1rmLbs": 110.83,
+          "e1rmKg": 50.67,
+          "actualWeightLbs": 87.5,
+          "actualWeightKg": 40.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-08-14",
+          "e1rmLbs": 114.0,
+          "e1rmKg": 50.67,
+          "actualWeightLbs": 90.0,
+          "actualWeightKg": 40.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-08-19",
+          "e1rmLbs": 111.0,
+          "e1rmKg": 51.0,
+          "actualWeightLbs": 92.5,
+          "actualWeightKg": 42.5,
+          "reps": 6
+        },
+        {
+          "date": "2026-08-28",
+          "e1rmLbs": 117.17,
+          "e1rmKg": 52.42,
+          "actualWeightLbs": 95.0,
+          "actualWeightKg": 42.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-09-02",
+          "e1rmLbs": 123.5,
+          "e1rmKg": 57.0,
+          "actualWeightLbs": 97.5,
+          "actualWeightKg": 45.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-09-07",
+          "e1rmLbs": 116.67,
+          "e1rmKg": 52.5,
+          "actualWeightLbs": 100.0,
+          "actualWeightKg": 45.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-09-11",
+          "e1rmLbs": 114.0,
+          "e1rmKg": 50.67,
+          "actualWeightLbs": 90.0,
+          "actualWeightKg": 40.0,
+          "reps": 8
+        },
+        {
+          "date": "2026-09-16",
+          "e1rmLbs": 114.08,
+          "e1rmKg": 52.42,
+          "actualWeightLbs": 92.5,
+          "actualWeightKg": 42.5,
+          "reps": 7
+        },
+        {
+          "date": "2026-10-12",
+          "e1rmLbs": 87.5,
+          "e1rmKg": 40.83,
+          "actualWeightLbs": 75.0,
+          "actualWeightKg": 35.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-10-28",
+          "e1rmLbs": 52.5,
+          "e1rmKg": 23.33,
+          "actualWeightLbs": 45.0,
+          "actualWeightKg": 20.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-11-02",
+          "e1rmLbs": 52.5,
+          "e1rmKg": 23.33,
+          "actualWeightLbs": 45.0,
+          "actualWeightKg": 20.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-11-09",
+          "e1rmLbs": 70.0,
+          "e1rmKg": 32.08,
+          "actualWeightLbs": 60.0,
+          "actualWeightKg": 27.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-11-11",
+          "e1rmLbs": 66.0,
+          "e1rmKg": 30.0,
+          "actualWeightLbs": 55.0,
+          "actualWeightKg": 25.0,
+          "reps": 6
+        },
+        {
+          "date": "2026-11-16",
+          "e1rmLbs": 67.08,
+          "e1rmKg": 29.17,
+          "actualWeightLbs": 57.5,
+          "actualWeightKg": 25.0,
+          "reps": 5
+        },
+        {
+          "date": "2026-11-27",
+          "e1rmLbs": 58.33,
+          "e1rmKg": 26.25,
+          "actualWeightLbs": 50.0,
+          "actualWeightKg": 22.5,
+          "reps": 5
+        },
+        {
+          "date": "2026-12-02",
+          "e1rmLbs": 52.5,
+          "e1rmKg": 23.33,
+          "actualWeightLbs": 45.0,
+          "actualWeightKg": 20.0,
+          "reps": 5
         }
       ]
     }
@@ -24264,6 +26621,281 @@
           "date": "2026-03-20",
           "volumeLbs": 5235.0,
           "volumeKg": 2372.5
+        },
+        {
+          "date": "2026-03-23",
+          "volumeLbs": 5310.0,
+          "volumeKg": 2410.0
+        },
+        {
+          "date": "2026-03-27",
+          "volumeLbs": 5945.0,
+          "volumeKg": 2702.5
+        },
+        {
+          "date": "2026-03-30",
+          "volumeLbs": 6315.0,
+          "volumeKg": 2875.0
+        },
+        {
+          "date": "2026-04-03",
+          "volumeLbs": 6405.0,
+          "volumeKg": 2920.0
+        },
+        {
+          "date": "2026-04-06",
+          "volumeLbs": 3690.0,
+          "volumeKg": 1677.5
+        },
+        {
+          "date": "2026-04-20",
+          "volumeLbs": 3520.0,
+          "volumeKg": 1587.5
+        },
+        {
+          "date": "2026-04-24",
+          "volumeLbs": 2660.0,
+          "volumeKg": 1210.0
+        },
+        {
+          "date": "2026-04-27",
+          "volumeLbs": 4245.0,
+          "volumeKg": 1937.5
+        },
+        {
+          "date": "2026-05-01",
+          "volumeLbs": 3765.0,
+          "volumeKg": 1682.5
+        },
+        {
+          "date": "2026-05-04",
+          "volumeLbs": 4230.0,
+          "volumeKg": 1895.0
+        },
+        {
+          "date": "2026-05-08",
+          "volumeLbs": 3830.0,
+          "volumeKg": 1720.0
+        },
+        {
+          "date": "2026-05-11",
+          "volumeLbs": 4845.0,
+          "volumeKg": 2185.0
+        },
+        {
+          "date": "2026-05-15",
+          "volumeLbs": 4425.0,
+          "volumeKg": 2000.0
+        },
+        {
+          "date": "2026-05-18",
+          "volumeLbs": 4590.0,
+          "volumeKg": 2080.0
+        },
+        {
+          "date": "2026-05-22",
+          "volumeLbs": 4680.0,
+          "volumeKg": 2125.0
+        },
+        {
+          "date": "2026-05-25",
+          "volumeLbs": 1190.0,
+          "volumeKg": 540.0
+        },
+        {
+          "date": "2026-05-29",
+          "volumeLbs": 4320.0,
+          "volumeKg": 1945.0
+        },
+        {
+          "date": "2026-06-01",
+          "volumeLbs": 4200.0,
+          "volumeKg": 1895.0
+        },
+        {
+          "date": "2026-06-08",
+          "volumeLbs": 4500.0,
+          "volumeKg": 2035.0
+        },
+        {
+          "date": "2026-06-10",
+          "volumeLbs": 3930.0,
+          "volumeKg": 1780.0
+        },
+        {
+          "date": "2026-06-15",
+          "volumeLbs": 3435.0,
+          "volumeKg": 1560.0
+        },
+        {
+          "date": "2026-06-19",
+          "volumeLbs": 4320.0,
+          "volumeKg": 1945.0
+        },
+        {
+          "date": "2026-06-22",
+          "volumeLbs": 5355.0,
+          "volumeKg": 2420.0
+        },
+        {
+          "date": "2026-06-26",
+          "volumeLbs": 4485.0,
+          "volumeKg": 2035.0
+        },
+        {
+          "date": "2026-06-29",
+          "volumeLbs": 2370.0,
+          "volumeKg": 1075.0
+        },
+        {
+          "date": "2026-07-03",
+          "volumeLbs": 4435.0,
+          "volumeKg": 2000.0
+        },
+        {
+          "date": "2026-07-06",
+          "volumeLbs": 4935.0,
+          "volumeKg": 2230.0
+        },
+        {
+          "date": "2026-07-27",
+          "volumeLbs": 2605.0,
+          "volumeKg": 1180.0
+        },
+        {
+          "date": "2026-07-31",
+          "volumeLbs": 3875.0,
+          "volumeKg": 1767.5
+        },
+        {
+          "date": "2026-08-03",
+          "volumeLbs": 4050.0,
+          "volumeKg": 1810.0
+        },
+        {
+          "date": "2026-08-07",
+          "volumeLbs": 3945.0,
+          "volumeKg": 1767.5
+        },
+        {
+          "date": "2026-08-10",
+          "volumeLbs": 4515.0,
+          "volumeKg": 2027.5
+        },
+        {
+          "date": "2026-08-14",
+          "volumeLbs": 4320.0,
+          "volumeKg": 1945.0
+        },
+        {
+          "date": "2026-08-17",
+          "volumeLbs": 4200.0,
+          "volumeKg": 1895.0
+        },
+        {
+          "date": "2026-08-21",
+          "volumeLbs": 4285.0,
+          "volumeKg": 1937.5
+        },
+        {
+          "date": "2026-08-28",
+          "volumeLbs": 4770.0,
+          "volumeKg": 2162.5
+        },
+        {
+          "date": "2026-08-31",
+          "volumeLbs": 4290.0,
+          "volumeKg": 1945.0
+        },
+        {
+          "date": "2026-09-04",
+          "volumeLbs": 5325.0,
+          "volumeKg": 2425.0
+        },
+        {
+          "date": "2026-09-07",
+          "volumeLbs": 4995.0,
+          "volumeKg": 2275.0
+        },
+        {
+          "date": "2026-09-11",
+          "volumeLbs": 4785.0,
+          "volumeKg": 2185.0
+        },
+        {
+          "date": "2026-09-14",
+          "volumeLbs": 5350.0,
+          "volumeKg": 2405.0
+        },
+        {
+          "date": "2026-09-18",
+          "volumeLbs": 3130.0,
+          "volumeKg": 1405.0
+        },
+        {
+          "date": "2026-09-28",
+          "volumeLbs": 4560.0,
+          "volumeKg": 2072.5
+        },
+        {
+          "date": "2026-10-05",
+          "volumeLbs": 3770.0,
+          "volumeKg": 1712.5
+        },
+        {
+          "date": "2026-10-09",
+          "volumeLbs": 4320.0,
+          "volumeKg": 1945.0
+        },
+        {
+          "date": "2026-10-12",
+          "volumeLbs": 4695.0,
+          "volumeKg": 2117.5
+        },
+        {
+          "date": "2026-10-16",
+          "volumeLbs": 5025.0,
+          "volumeKg": 2275.0
+        },
+        {
+          "date": "2026-10-28",
+          "volumeLbs": 1470.0,
+          "volumeKg": 662.5
+        },
+        {
+          "date": "2026-10-30",
+          "volumeLbs": 4815.0,
+          "volumeKg": 2185.0
+        },
+        {
+          "date": "2026-11-02",
+          "volumeLbs": 4920.0,
+          "volumeKg": 2237.5
+        },
+        {
+          "date": "2026-11-09",
+          "volumeLbs": 4710.0,
+          "volumeKg": 2147.5
+        },
+        {
+          "date": "2026-11-13",
+          "volumeLbs": 5265.0,
+          "volumeKg": 2405.0
+        },
+        {
+          "date": "2026-11-16",
+          "volumeLbs": 5595.0,
+          "volumeKg": 2515.0
+        },
+        {
+          "date": "2026-11-27",
+          "volumeLbs": 5185.0,
+          "volumeKg": 2335.0
+        },
+        {
+          "date": "2026-11-30",
+          "volumeLbs": 5010.0,
+          "volumeKg": 2260.0
         }
       ]
     },
@@ -26374,6 +29006,206 @@
           "date": "2026-03-20",
           "volumeLbs": 3835.0,
           "volumeKg": 1727.5
+        },
+        {
+          "date": "2026-03-25",
+          "volumeLbs": 3775.0,
+          "volumeKg": 1725.0
+        },
+        {
+          "date": "2026-03-30",
+          "volumeLbs": 4102.5,
+          "volumeKg": 1852.5
+        },
+        {
+          "date": "2026-04-03",
+          "volumeLbs": 3860.0,
+          "volumeKg": 1725.0
+        },
+        {
+          "date": "2026-04-08",
+          "volumeLbs": 4522.5,
+          "volumeKg": 2045.0
+        },
+        {
+          "date": "2026-04-20",
+          "volumeLbs": 2960.0,
+          "volumeKg": 1332.5
+        },
+        {
+          "date": "2026-04-29",
+          "volumeLbs": 1955.0,
+          "volumeKg": 887.5
+        },
+        {
+          "date": "2026-05-04",
+          "volumeLbs": 2750.0,
+          "volumeKg": 1255.0
+        },
+        {
+          "date": "2026-05-08",
+          "volumeLbs": 2970.0,
+          "volumeKg": 1360.0
+        },
+        {
+          "date": "2026-05-13",
+          "volumeLbs": 3480.0,
+          "volumeKg": 1592.5
+        },
+        {
+          "date": "2026-05-18",
+          "volumeLbs": 3565.0,
+          "volumeKg": 1632.5
+        },
+        {
+          "date": "2026-05-22",
+          "volumeLbs": 3675.0,
+          "volumeKg": 1637.5
+        },
+        {
+          "date": "2026-05-27",
+          "volumeLbs": 3305.0,
+          "volumeKg": 1475.0
+        },
+        {
+          "date": "2026-06-01",
+          "volumeLbs": 3410.0,
+          "volumeKg": 1527.5
+        },
+        {
+          "date": "2026-06-08",
+          "volumeLbs": 3435.0,
+          "volumeKg": 1542.5
+        },
+        {
+          "date": "2026-06-12",
+          "volumeLbs": 3935.0,
+          "volumeKg": 1800.0
+        },
+        {
+          "date": "2026-06-19",
+          "volumeLbs": 4035.0,
+          "volumeKg": 1850.0
+        },
+        {
+          "date": "2026-06-24",
+          "volumeLbs": 3840.0,
+          "volumeKg": 1712.5
+        },
+        {
+          "date": "2026-06-29",
+          "volumeLbs": 2565.0,
+          "volumeKg": 1157.5
+        },
+        {
+          "date": "2026-07-03",
+          "volumeLbs": 1860.0,
+          "volumeKg": 837.5
+        },
+        {
+          "date": "2026-07-08",
+          "volumeLbs": 1860.0,
+          "volumeKg": 827.5
+        },
+        {
+          "date": "2026-07-24",
+          "volumeLbs": 1650.0,
+          "volumeKg": 755.0
+        },
+        {
+          "date": "2026-07-29",
+          "volumeLbs": 2430.0,
+          "volumeKg": 1100.0
+        },
+        {
+          "date": "2026-08-03",
+          "volumeLbs": 2475.0,
+          "volumeKg": 1105.0
+        },
+        {
+          "date": "2026-08-07",
+          "volumeLbs": 2745.0,
+          "volumeKg": 1220.0
+        },
+        {
+          "date": "2026-08-12",
+          "volumeLbs": 2985.0,
+          "volumeKg": 1352.5
+        },
+        {
+          "date": "2026-08-17",
+          "volumeLbs": 3030.0,
+          "volumeKg": 1352.5
+        },
+        {
+          "date": "2026-08-21",
+          "volumeLbs": 3075.0,
+          "volumeKg": 1397.5
+        },
+        {
+          "date": "2026-08-26",
+          "volumeLbs": 2400.0,
+          "volumeKg": 1075.0
+        },
+        {
+          "date": "2026-08-31",
+          "volumeLbs": 3047.5,
+          "volumeKg": 1375.0
+        },
+        {
+          "date": "2026-09-04",
+          "volumeLbs": 2810.0,
+          "volumeKg": 1265.0
+        },
+        {
+          "date": "2026-09-09",
+          "volumeLbs": 2937.5,
+          "volumeKg": 1347.5
+        },
+        {
+          "date": "2026-09-14",
+          "volumeLbs": 3550.0,
+          "volumeKg": 1610.0
+        },
+        {
+          "date": "2026-09-18",
+          "volumeLbs": 2135.0,
+          "volumeKg": 965.0
+        },
+        {
+          "date": "2026-10-05",
+          "volumeLbs": 705.0,
+          "volumeKg": 312.5
+        },
+        {
+          "date": "2026-10-14",
+          "volumeLbs": 225.0,
+          "volumeKg": 100.0
+        },
+        {
+          "date": "2026-10-30",
+          "volumeLbs": 1325.0,
+          "volumeKg": 587.5
+        },
+        {
+          "date": "2026-11-04",
+          "volumeLbs": 450.0,
+          "volumeKg": 200.0
+        },
+        {
+          "date": "2026-11-13",
+          "volumeLbs": 450.0,
+          "volumeKg": 200.0
+        },
+        {
+          "date": "2026-11-25",
+          "volumeLbs": 1100.0,
+          "volumeKg": 500.0
+        },
+        {
+          "date": "2026-11-30",
+          "volumeLbs": 600.0,
+          "volumeKg": 275.0
         }
       ]
     },
@@ -27579,6 +30411,166 @@
           "date": "2026-03-18",
           "volumeLbs": 4650.0,
           "volumeKg": 2100.0
+        },
+        {
+          "date": "2026-03-25",
+          "volumeLbs": 4180.0,
+          "volumeKg": 1890.0
+        },
+        {
+          "date": "2026-04-01",
+          "volumeLbs": 4470.0,
+          "volumeKg": 2022.5
+        },
+        {
+          "date": "2026-04-08",
+          "volumeLbs": 3630.0,
+          "volumeKg": 1640.0
+        },
+        {
+          "date": "2026-04-22",
+          "volumeLbs": 4275.0,
+          "volumeKg": 1942.5
+        },
+        {
+          "date": "2026-04-29",
+          "volumeLbs": 2750.0,
+          "volumeKg": 1250.0
+        },
+        {
+          "date": "2026-05-06",
+          "volumeLbs": 3950.0,
+          "volumeKg": 1800.0
+        },
+        {
+          "date": "2026-05-13",
+          "volumeLbs": 3585.0,
+          "volumeKg": 1605.0
+        },
+        {
+          "date": "2026-05-20",
+          "volumeLbs": 4650.0,
+          "volumeKg": 2100.0
+        },
+        {
+          "date": "2026-05-27",
+          "volumeLbs": 5200.0,
+          "volumeKg": 2350.0
+        },
+        {
+          "date": "2026-06-03",
+          "volumeLbs": 2650.0,
+          "volumeKg": 1200.0
+        },
+        {
+          "date": "2026-06-12",
+          "volumeLbs": 2825.0,
+          "volumeKg": 1275.0
+        },
+        {
+          "date": "2026-06-17",
+          "volumeLbs": 4075.0,
+          "volumeKg": 1825.0
+        },
+        {
+          "date": "2026-06-24",
+          "volumeLbs": 4690.0,
+          "volumeKg": 2120.0
+        },
+        {
+          "date": "2026-07-01",
+          "volumeLbs": 3855.0,
+          "volumeKg": 1740.0
+        },
+        {
+          "date": "2026-07-08",
+          "volumeLbs": 3100.0,
+          "volumeKg": 1400.0
+        },
+        {
+          "date": "2026-07-22",
+          "volumeLbs": 2700.0,
+          "volumeKg": 1225.0
+        },
+        {
+          "date": "2026-07-29",
+          "volumeLbs": 4650.0,
+          "volumeKg": 2112.5
+        },
+        {
+          "date": "2026-08-05",
+          "volumeLbs": 4965.0,
+          "volumeKg": 2257.5
+        },
+        {
+          "date": "2026-08-12",
+          "volumeLbs": 4150.0,
+          "volumeKg": 1887.5
+        },
+        {
+          "date": "2026-08-19",
+          "volumeLbs": 5410.0,
+          "volumeKg": 2467.5
+        },
+        {
+          "date": "2026-08-26",
+          "volumeLbs": 4300.0,
+          "volumeKg": 1950.0
+        },
+        {
+          "date": "2026-09-02",
+          "volumeLbs": 3400.0,
+          "volumeKg": 1525.0
+        },
+        {
+          "date": "2026-09-09",
+          "volumeLbs": 5010.0,
+          "volumeKg": 2250.0
+        },
+        {
+          "date": "2026-09-16",
+          "volumeLbs": 2900.0,
+          "volumeKg": 1300.0
+        },
+        {
+          "date": "2026-09-23",
+          "volumeLbs": 4685.0,
+          "volumeKg": 2130.0
+        },
+        {
+          "date": "2026-10-07",
+          "volumeLbs": 1825.0,
+          "volumeKg": 825.0
+        },
+        {
+          "date": "2026-10-14",
+          "volumeLbs": 4690.0,
+          "volumeKg": 2120.0
+        },
+        {
+          "date": "2026-10-28",
+          "volumeLbs": 4730.0,
+          "volumeKg": 2140.0
+        },
+        {
+          "date": "2026-11-04",
+          "volumeLbs": 4770.0,
+          "volumeKg": 2160.0
+        },
+        {
+          "date": "2026-11-11",
+          "volumeLbs": 4860.0,
+          "volumeKg": 2205.0
+        },
+        {
+          "date": "2026-11-25",
+          "volumeLbs": 4925.0,
+          "volumeKg": 2237.5
+        },
+        {
+          "date": "2026-12-02",
+          "volumeLbs": 4965.0,
+          "volumeKg": 2257.5
         }
       ]
     },
@@ -29174,6 +32166,221 @@
           "date": "2026-03-18",
           "volumeLbs": 2405.0,
           "volumeKg": 1097.5
+        },
+        {
+          "date": "2026-03-23",
+          "volumeLbs": 2222.5,
+          "volumeKg": 992.5
+        },
+        {
+          "date": "2026-03-27",
+          "volumeLbs": 2490.0,
+          "volumeKg": 1140.0
+        },
+        {
+          "date": "2026-04-01",
+          "volumeLbs": 2575.0,
+          "volumeKg": 1182.5
+        },
+        {
+          "date": "2026-04-06",
+          "volumeLbs": 2362.5,
+          "volumeKg": 1060.0
+        },
+        {
+          "date": "2026-04-10",
+          "volumeLbs": 1025.0,
+          "volumeKg": 467.5
+        },
+        {
+          "date": "2026-04-22",
+          "volumeLbs": 2065.0,
+          "volumeKg": 927.5
+        },
+        {
+          "date": "2026-04-27",
+          "volumeLbs": 1980.0,
+          "volumeKg": 910.0
+        },
+        {
+          "date": "2026-05-01",
+          "volumeLbs": 1725.0,
+          "volumeKg": 775.0
+        },
+        {
+          "date": "2026-05-06",
+          "volumeLbs": 1957.5,
+          "volumeKg": 902.5
+        },
+        {
+          "date": "2026-05-11",
+          "volumeLbs": 2250.0,
+          "volumeKg": 1017.5
+        },
+        {
+          "date": "2026-05-15",
+          "volumeLbs": 2385.0,
+          "volumeKg": 1100.0
+        },
+        {
+          "date": "2026-05-20",
+          "volumeLbs": 2430.0,
+          "volumeKg": 1105.0
+        },
+        {
+          "date": "2026-05-25",
+          "volumeLbs": 2925.0,
+          "volumeKg": 1305.0
+        },
+        {
+          "date": "2026-05-29",
+          "volumeLbs": 2447.5,
+          "volumeKg": 1092.5
+        },
+        {
+          "date": "2026-06-03",
+          "volumeLbs": 2250.0,
+          "volumeKg": 1030.0
+        },
+        {
+          "date": "2026-06-10",
+          "volumeLbs": 2287.5,
+          "volumeKg": 1030.0
+        },
+        {
+          "date": "2026-06-15",
+          "volumeLbs": 1730.0,
+          "volumeKg": 787.5
+        },
+        {
+          "date": "2026-06-17",
+          "volumeLbs": 2405.0,
+          "volumeKg": 1097.5
+        },
+        {
+          "date": "2026-06-22",
+          "volumeLbs": 2437.5,
+          "volumeKg": 1092.5
+        },
+        {
+          "date": "2026-06-26",
+          "volumeLbs": 2235.0,
+          "volumeKg": 1020.0
+        },
+        {
+          "date": "2026-07-01",
+          "volumeLbs": 1775.0,
+          "volumeKg": 805.0
+        },
+        {
+          "date": "2026-07-06",
+          "volumeLbs": 1920.0,
+          "volumeKg": 865.0
+        },
+        {
+          "date": "2026-07-10",
+          "volumeLbs": 1445.0,
+          "volumeKg": 665.0
+        },
+        {
+          "date": "2026-07-22",
+          "volumeLbs": 360.0,
+          "volumeKg": 160.0
+        },
+        {
+          "date": "2026-07-27",
+          "volumeLbs": 1810.0,
+          "volumeKg": 837.5
+        },
+        {
+          "date": "2026-07-31",
+          "volumeLbs": 1935.0,
+          "volumeKg": 875.0
+        },
+        {
+          "date": "2026-08-05",
+          "volumeLbs": 1500.0,
+          "volumeKg": 662.5
+        },
+        {
+          "date": "2026-08-10",
+          "volumeLbs": 2025.0,
+          "volumeKg": 920.0
+        },
+        {
+          "date": "2026-08-14",
+          "volumeLbs": 1845.0,
+          "volumeKg": 820.0
+        },
+        {
+          "date": "2026-08-19",
+          "volumeLbs": 1705.0,
+          "volumeKg": 780.0
+        },
+        {
+          "date": "2026-08-28",
+          "volumeLbs": 2065.0,
+          "volumeKg": 922.5
+        },
+        {
+          "date": "2026-09-02",
+          "volumeLbs": 2175.0,
+          "volumeKg": 1000.0
+        },
+        {
+          "date": "2026-09-07",
+          "volumeLbs": 1225.0,
+          "volumeKg": 550.0
+        },
+        {
+          "date": "2026-09-11",
+          "volumeLbs": 1815.0,
+          "volumeKg": 810.0
+        },
+        {
+          "date": "2026-09-16",
+          "volumeLbs": 1797.5,
+          "volumeKg": 822.5
+        },
+        {
+          "date": "2026-10-12",
+          "volumeLbs": 1575.0,
+          "volumeKg": 725.0
+        },
+        {
+          "date": "2026-10-28",
+          "volumeLbs": 450.0,
+          "volumeKg": 200.0
+        },
+        {
+          "date": "2026-11-02",
+          "volumeLbs": 450.0,
+          "volumeKg": 200.0
+        },
+        {
+          "date": "2026-11-09",
+          "volumeLbs": 600.0,
+          "volumeKg": 275.0
+        },
+        {
+          "date": "2026-11-11",
+          "volumeLbs": 880.0,
+          "volumeKg": 400.0
+        },
+        {
+          "date": "2026-11-16",
+          "volumeLbs": 575.0,
+          "volumeKg": 250.0
+        },
+        {
+          "date": "2026-11-27",
+          "volumeLbs": 500.0,
+          "volumeKg": 225.0
+        },
+        {
+          "date": "2026-12-02",
+          "volumeLbs": 450.0,
+          "volumeKg": 200.0
         }
       ]
     }
@@ -29299,10 +32506,10 @@
     {
       "name": "GreySkull LP with Arms",
       "startDate": "2024-07-22",
-      "endDate": "2026-03-20",
-      "workouts": 114,
-      "totalVolumeLbs": 898762.5,
-      "totalVolumeKg": 406265.0,
+      "endDate": "2026-12-02",
+      "workouts": 204,
+      "totalVolumeLbs": 1532440.0,
+      "totalVolumeKg": 693120.0,
       "prsSet": 1
     },
     {
@@ -29335,9 +32542,9 @@
   ],
   "workoutsByDayOfWeek": {
     "Monday": {
-      "count": 244,
-      "avgVolumeLbs": 7398.92,
-      "avgVolumeKg": 3352.7
+      "count": 273,
+      "avgVolumeLbs": 7419.01,
+      "avgVolumeKg": 3361.19
     },
     "Tuesday": {
       "count": 189,
@@ -29345,9 +32552,9 @@
       "avgVolumeKg": 3110.58
     },
     "Wednesday": {
-      "count": 140,
-      "avgVolumeLbs": 6505.27,
-      "avgVolumeKg": 2943.84
+      "count": 173,
+      "avgVolumeLbs": 6525.35,
+      "avgVolumeKg": 2952.66
     },
     "Thursday": {
       "count": 191,
@@ -29355,9 +32562,9 @@
       "avgVolumeKg": 3023.72
     },
     "Friday": {
-      "count": 225,
-      "avgVolumeLbs": 7538.93,
-      "avgVolumeKg": 3409.98
+      "count": 253,
+      "avgVolumeLbs": 7477.22,
+      "avgVolumeKg": 3382.93
     },
     "Saturday": {
       "count": 13,
@@ -29681,7 +32888,7 @@
     "current": {
       "lbs": 205.0,
       "kg": 93.0,
-      "date": "2026-03-20"
+      "date": "2026-12-02"
     },
     "starting": {
       "lbs": 182.0,
@@ -29691,11 +32898,11 @@
     "stats": {
       "minLbs": 180.0,
       "maxLbs": 205.0,
-      "avgLbs": 184.5,
+      "avgLbs": 186.2,
       "minKg": 81.6,
       "maxKg": 93.0,
-      "avgKg": 83.7,
-      "totalEntries": 1012
+      "avgKg": 84.4,
+      "totalEntries": 1102
     },
     "monthlyTimeline": [
       {
@@ -30416,7 +33623,97 @@
         "minKg": 93.0,
         "maxKg": 93.0,
         "avgKg": 93.0,
+        "entries": 13
+      },
+      {
+        "month": "2026-04",
+        "minLbs": 205.0,
+        "maxLbs": 205.0,
+        "avgLbs": 205.0,
+        "minKg": 93.0,
+        "maxKg": 93.0,
+        "avgKg": 93.0,
+        "entries": 10
+      },
+      {
+        "month": "2026-05",
+        "minLbs": 205.0,
+        "maxLbs": 205.0,
+        "avgLbs": 205.0,
+        "minKg": 93.0,
+        "maxKg": 93.0,
+        "avgKg": 93.0,
+        "entries": 13
+      },
+      {
+        "month": "2026-06",
+        "minLbs": 205.0,
+        "maxLbs": 205.0,
+        "avgLbs": 205.0,
+        "minKg": 93.0,
+        "maxKg": 93.0,
+        "avgKg": 93.0,
+        "entries": 12
+      },
+      {
+        "month": "2026-07",
+        "minLbs": 205.0,
+        "maxLbs": 205.0,
+        "avgLbs": 205.0,
+        "minKg": 93.0,
+        "maxKg": 93.0,
+        "avgKg": 93.0,
+        "entries": 10
+      },
+      {
+        "month": "2026-08",
+        "minLbs": 205.0,
+        "maxLbs": 205.0,
+        "avgLbs": 205.0,
+        "minKg": 93.0,
+        "maxKg": 93.0,
+        "avgKg": 93.0,
+        "entries": 12
+      },
+      {
+        "month": "2026-09",
+        "minLbs": 205.0,
+        "maxLbs": 205.0,
+        "avgLbs": 205.0,
+        "minKg": 93.0,
+        "maxKg": 93.0,
+        "avgKg": 93.0,
+        "entries": 10
+      },
+      {
+        "month": "2026-10",
+        "minLbs": 205.0,
+        "maxLbs": 205.0,
+        "avgLbs": 205.0,
+        "minKg": 93.0,
+        "maxKg": 93.0,
+        "avgKg": 93.0,
         "entries": 9
+      },
+      {
+        "month": "2026-11",
+        "minLbs": 205.0,
+        "maxLbs": 205.0,
+        "avgLbs": 205.0,
+        "minKg": 93.0,
+        "maxKg": 93.0,
+        "avgKg": 93.0,
+        "entries": 9
+      },
+      {
+        "month": "2026-12",
+        "minLbs": 205.0,
+        "maxLbs": 205.0,
+        "avgLbs": 205.0,
+        "minKg": 93.0,
+        "maxKg": 93.0,
+        "avgKg": 93.0,
+        "entries": 1
       }
     ],
     "stalePeriods": [
@@ -30429,8 +33726,8 @@
       {
         "weightLbs": 205.0,
         "startDate": "2025-03-07",
-        "endDate": "2026-03-20",
-        "count": 132
+        "endDate": "2026-12-02",
+        "count": 222
       }
     ]
   },
@@ -30445,12 +33742,12 @@
         "multiple": 2.22
       },
       "current": {
-        "date": "2026-03-20",
-        "liftLbs": 270.0,
-        "liftKg": 122.5,
+        "date": "2026-11-30",
+        "liftLbs": 255.0,
+        "liftKg": 115.0,
         "bodyWeightLbs": 205.0,
         "bodyWeightKg": 93.0,
-        "multiple": 1.32
+        "multiple": 1.24
       },
       "monthlyProgression": [
         {
@@ -31015,11 +34312,75 @@
         },
         {
           "month": "2026-03",
-          "maxLiftLbs": 270.0,
-          "maxLiftKg": 122.5,
+          "maxLiftLbs": 285.0,
+          "maxLiftKg": 130.0,
           "avgBwLbs": 205.0,
           "avgBwKg": 93.0,
-          "bwMultiple": 1.32
+          "bwMultiple": 1.39
+        },
+        {
+          "month": "2026-04",
+          "maxLiftLbs": 295.0,
+          "maxLiftKg": 135.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.44
+        },
+        {
+          "month": "2026-05",
+          "maxLiftLbs": 225.0,
+          "maxLiftKg": 102.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.1
+        },
+        {
+          "month": "2026-06",
+          "maxLiftLbs": 225.0,
+          "maxLiftKg": 102.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.1
+        },
+        {
+          "month": "2026-07",
+          "maxLiftLbs": 210.0,
+          "maxLiftKg": 95.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.02
+        },
+        {
+          "month": "2026-08",
+          "maxLiftLbs": 225.0,
+          "maxLiftKg": 102.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.1
+        },
+        {
+          "month": "2026-09",
+          "maxLiftLbs": 250.0,
+          "maxLiftKg": 112.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.22
+        },
+        {
+          "month": "2026-10",
+          "maxLiftLbs": 230.0,
+          "maxLiftKg": 105.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.12
+        },
+        {
+          "month": "2026-11",
+          "maxLiftLbs": 255.0,
+          "maxLiftKg": 115.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.24
         }
       ]
     },
@@ -31033,12 +34394,12 @@
         "multiple": 1.52
       },
       "current": {
-        "date": "2026-03-20",
-        "liftLbs": 182.5,
-        "liftKg": 82.5,
+        "date": "2026-11-30",
+        "liftLbs": 60.0,
+        "liftKg": 27.5,
         "bodyWeightLbs": 205.0,
         "bodyWeightKg": 93.0,
-        "multiple": 0.89
+        "multiple": 0.29
       },
       "monthlyProgression": [
         {
@@ -31603,11 +34964,75 @@
         },
         {
           "month": "2026-03",
-          "maxLiftLbs": 182.5,
-          "maxLiftKg": 82.5,
+          "maxLiftLbs": 187.5,
+          "maxLiftKg": 85.0,
           "avgBwLbs": 205.0,
           "avgBwKg": 93.0,
-          "bwMultiple": 0.89
+          "bwMultiple": 0.91
+        },
+        {
+          "month": "2026-04",
+          "maxLiftLbs": 192.5,
+          "maxLiftKg": 87.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.94
+        },
+        {
+          "month": "2026-05",
+          "maxLiftLbs": 140.0,
+          "maxLiftKg": 62.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.68
+        },
+        {
+          "month": "2026-06",
+          "maxLiftLbs": 165.0,
+          "maxLiftKg": 75.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.8
+        },
+        {
+          "month": "2026-07",
+          "maxLiftLbs": 150.0,
+          "maxLiftKg": 67.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.73
+        },
+        {
+          "month": "2026-08",
+          "maxLiftLbs": 150.0,
+          "maxLiftKg": 67.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.73
+        },
+        {
+          "month": "2026-09",
+          "maxLiftLbs": 165.0,
+          "maxLiftKg": 75.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.8
+        },
+        {
+          "month": "2026-10",
+          "maxLiftLbs": 90.0,
+          "maxLiftKg": 40.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.44
+        },
+        {
+          "month": "2026-11",
+          "maxLiftLbs": 65.0,
+          "maxLiftKg": 30.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.32
         }
       ]
     },
@@ -31621,12 +35046,12 @@
         "multiple": 2.58
       },
       "current": {
-        "date": "2026-03-18",
-        "liftLbs": 250.0,
-        "liftKg": 112.5,
+        "date": "2026-12-02",
+        "liftLbs": 280.0,
+        "liftKg": 127.5,
         "bodyWeightLbs": 205.0,
         "bodyWeightKg": 93.0,
-        "multiple": 1.22
+        "multiple": 1.37
       },
       "monthlyProgression": [
         {
@@ -32183,11 +35608,83 @@
         },
         {
           "month": "2026-03",
-          "maxLiftLbs": 250.0,
-          "maxLiftKg": 112.5,
+          "maxLiftLbs": 255.0,
+          "maxLiftKg": 115.0,
           "avgBwLbs": 205.0,
           "avgBwKg": 93.0,
-          "bwMultiple": 1.22
+          "bwMultiple": 1.24
+        },
+        {
+          "month": "2026-04",
+          "maxLiftLbs": 265.0,
+          "maxLiftKg": 120.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.29
+        },
+        {
+          "month": "2026-05",
+          "maxLiftLbs": 255.0,
+          "maxLiftKg": 115.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.24
+        },
+        {
+          "month": "2026-06",
+          "maxLiftLbs": 255.0,
+          "maxLiftKg": 115.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.24
+        },
+        {
+          "month": "2026-07",
+          "maxLiftLbs": 275.0,
+          "maxLiftKg": 125.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.34
+        },
+        {
+          "month": "2026-08",
+          "maxLiftLbs": 295.0,
+          "maxLiftKg": 135.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.44
+        },
+        {
+          "month": "2026-09",
+          "maxLiftLbs": 305.0,
+          "maxLiftKg": 137.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.49
+        },
+        {
+          "month": "2026-10",
+          "maxLiftLbs": 260.0,
+          "maxLiftKg": 117.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.27
+        },
+        {
+          "month": "2026-11",
+          "maxLiftLbs": 275.0,
+          "maxLiftKg": 125.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.34
+        },
+        {
+          "month": "2026-12",
+          "maxLiftLbs": 280.0,
+          "maxLiftKg": 127.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 1.37
         }
       ]
     },
@@ -32201,12 +35698,12 @@
         "multiple": 1.0
       },
       "current": {
-        "date": "2026-03-18",
-        "liftLbs": 115.0,
-        "liftKg": 52.5,
+        "date": "2026-12-02",
+        "liftLbs": 45.0,
+        "liftKg": 20.0,
         "bodyWeightLbs": 205.0,
         "bodyWeightKg": 93.0,
-        "multiple": 0.56
+        "multiple": 0.22
       },
       "monthlyProgression": [
         {
@@ -32736,6 +36233,78 @@
           "avgBwLbs": 205.0,
           "avgBwKg": 93.0,
           "bwMultiple": 0.61
+        },
+        {
+          "month": "2026-04",
+          "maxLiftLbs": 127.5,
+          "maxLiftKg": 57.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.62
+        },
+        {
+          "month": "2026-05",
+          "maxLiftLbs": 117.5,
+          "maxLiftKg": 52.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.57
+        },
+        {
+          "month": "2026-06",
+          "maxLiftLbs": 125.0,
+          "maxLiftKg": 57.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.61
+        },
+        {
+          "month": "2026-07",
+          "maxLiftLbs": 110.0,
+          "maxLiftKg": 50.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.54
+        },
+        {
+          "month": "2026-08",
+          "maxLiftLbs": 95.0,
+          "maxLiftKg": 42.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.46
+        },
+        {
+          "month": "2026-09",
+          "maxLiftLbs": 100.0,
+          "maxLiftKg": 45.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.49
+        },
+        {
+          "month": "2026-10",
+          "maxLiftLbs": 75.0,
+          "maxLiftKg": 35.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.37
+        },
+        {
+          "month": "2026-11",
+          "maxLiftLbs": 60.0,
+          "maxLiftKg": 27.5,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.29
+        },
+        {
+          "month": "2026-12",
+          "maxLiftLbs": 45.0,
+          "maxLiftKg": 20.0,
+          "avgBwLbs": 205.0,
+          "avgBwKg": 93.0,
+          "bwMultiple": 0.22
         }
       ]
     },
